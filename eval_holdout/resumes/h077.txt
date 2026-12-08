@@ -1,0 +1,18 @@
+Leilani Brookstone
+Phoenix, AZ | leilani@example.com
+
+Employment
+Data Analyst, Fenwick Outdoor Supply  (July 2025 to now)
+- Built weekly sales and inventory dashboards in the BI tool used by 40 store managers
+- Wrote SQL with window functions to compute sell-through by region
+
+Analytics Intern, Fenwick Outdoor Supply  (May 2024 to August 2024)
+- Cleaned returns data in Excel; pivot tables for merchandising
+
+Core Skills
+SQL, Excel, the BI tool, Python (pandas)
+
+Training
+B.A. Economics, Riverhaven College, May 2025
+
+SYNTHETIC SAMPLE. Fictional person and companies.

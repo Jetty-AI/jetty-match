@@ -1,0 +1,12 @@
+Hannah Velasquez-Orr
+Portland area | hannah@example.com
+
+Work History
+Cobalt Bean Cafe
+Barista | 01/2023 - present
+* Opened and closed store
+
+Education
+B.S. Economics, Southmere University, 2025. Projects: SQL analysis of city bike data; regression on housing prices in R; dashboard of campus dining data
+
+SYNTHETIC SAMPLE. Fictional person and companies.

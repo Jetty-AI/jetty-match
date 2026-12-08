@@ -1,0 +1,22 @@
+Gregory Halvorsen
+VP of Engineering
+Seattle, WA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Cindervale Commerce - VP of Engineering
+Jan 2019 - Present
+- Lead an engineering organization of 140 across 16 teams and 5 directors.
+- Own a $28M engineering budget and vendor strategy.
+- Sponsored the company-wide migration to Kubernetes and Postgres.
+
+Cindervale Commerce - Director of Engineering
+2014 - 2018
+- Managed 6 managers; scaled backend org from 20 to 60.
+
+Ostrander Networks - Senior Software Engineer
+2006 - 2013
+- Wrote C++ and Python services for network monitoring.
+
+EDUCATION
+M.S. Computer Science, University of Washington, 2006

@@ -1,0 +1,18 @@
+Gabriel Asante
+Senior Machine Learning Engineer
+Seattle, WA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Marrowfield Commerce - Senior ML Engineer
+Apr 2018 - Present
+- Own ranking models for the search results page; 4.2% lift in conversion from a new transformer ranker.
+- Built training pipelines on Kubeflow and a model monitoring service for drift.
+- Lead design reviews for ML infrastructure across three teams.
+
+Harrowgate Travel - Software Engineer
+Aug 2014 - Mar 2018
+- Built hotel recommendation service; moved from heuristics to gradient-boosted models.
+
+EDUCATION
+M.S. Electrical Engineering, University of Washington, 2014

@@ -1,0 +1,21 @@
+Arjun Delacroix
+Software Engineering Intern (graduated)
+New York, NY
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+May 2026 CS graduate seeking a new grad role.
+
+EXPERIENCE
+Software Engineering Intern | Bluefin Brokerage | May 2025 - Aug 2025
+- Built Python service for trade reconciliation with pytest coverage
+- Code reviewed by senior engineers; shipped to prod
+
+Undergraduate Research Assistant | Columbia Systems Lab | Sept 2024 to May 2026
+- Go tools for distributed log analysis
+
+EDUCATION
+B.S. Computer Science, Columbia University, May 2026
+
+SKILLS
+Python, Go, SQL, Git

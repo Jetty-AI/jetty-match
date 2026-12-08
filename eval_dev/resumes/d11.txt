@@ -1,0 +1,18 @@
+Patrice Villeneuve
+Head of Business Intelligence
+St. Louis, MO
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+BI leader, thirteen years in reporting and dashboards.
+
+EXPERIENCE
+Head of Business Intelligence | Gatewood Pharmacy Chain | 2019-Present
+- Manage 8 BI developers
+- Tableau and SSRS reporting for 900 stores
+
+BI Developer | Gatewood Pharmacy Chain | 2013-2019
+- SSIS ETL and SQL Server cubes
+
+EDUCATION
+B.S. Information Systems, Saint Louis University, 2013

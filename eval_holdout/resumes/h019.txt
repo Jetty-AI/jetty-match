@@ -1,0 +1,18 @@
+Shawna Delacroix-Pike
+Denver, CO | shawna@example.com
+
+OBJECTIVE
+Senior backend engineer mindset with expertise in distributed systems, Python, Go, Kafka, Kubernetes, PostgreSQL, microservices and cloud.
+
+WORK
+QA Analyst at Wilmont Retail Group, 2019-05 - Present
++ Execute manual regression test cases for the e-commerce site
++ Log defects and verify fixes in the tracker
+
+Customer Service Rep at Wilmont Retail Group, 2016-02 - 2019-04
++ Handled order inquiries
+
+TECH
+Python, Go, Golang, Java, Kafka, Kubernetes, PostgreSQL, distributed systems, microservices, Terraform, public cloud, gRPC, Redis, payments, ledgers
+
+SYNTHETIC SAMPLE. Fictional person and companies.

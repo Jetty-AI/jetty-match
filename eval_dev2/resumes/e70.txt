@@ -1,0 +1,18 @@
+Kevin Brandt
+Backend Engineer (Go, Java, Kafka, PostgreSQL, Kubernetes, Distributed Systems)
+Tampa, FL
+
+SKILLS
+Go, Golang, Java, Kafka, PostgreSQL, Postgres, distributed systems, microservices, Kubernetes, payments, ledgers, on-call, incident response, mentoring, gRPC, REST, AWS, GCP, Azure
+
+EXPERIENCE
+Sunrise Dental Group, IT Support Specialist, 2019 to Present
+- Reset passwords and imaged laptops for 6 offices
+- Maintained the practice's WordPress website and plugins
+Gulfside Computer Repair, Technician, 2016 to 2019
+- Hardware repair, virus removal, customer intake
+
+EDUCATION
+A.A.S. Network Administration, Bayline Community College
+
+SYNTHETIC SAMPLE. Fictional person and companies.

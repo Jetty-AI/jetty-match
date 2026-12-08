@@ -1,0 +1,16 @@
+Andrea Bianchi
+Senior Data Scientist, Experimentation
+Remote
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Cartwheel Marketplace - Senior Data Scientist
+2020 - Present
+- Lead causal inference for marketplace policy changes: synthetic control, diff-in-diff, IV.
+- Built the company's experimentation platform metrics.
+
+Cartwheel Marketplace - Data Scientist
+2017 - 2020
+
+EDUCATION
+Ph.D. Economics, Boston College, 2017

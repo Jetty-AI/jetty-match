@@ -1,0 +1,26 @@
+Tomasz Wrenfield
+Chicago, IL | tomasz@example.com
+
+Summary
+Backend engineer, ten years building payment and logistics services.
+
+Employment
+Senior Software Engineer, Payments Core, Quarrystone Pay  (February 2021 to now)
+- Designed idempotent payout service in Python handling 4k requests/sec with exactly-once ledger writes
+- Led migration of a 2TB PostgreSQL ledger to partitioned tables, cutting p99 query time by 70%
+- Mentor three mid-level engineers; run the team's design review
+
+Software Engineer, Halvorsen Freight Tech  (June 2017 to January 2021)
+- Built Go and Python microservices for shipment tracking on a managed cloud with Terraform
+- Introduced Kafka consumers with retry and dead-letter queues
+
+Junior Developer, Bluefen Media  (January 2016 to May 2017)
+- Maintained Django APIs and wrote integration tests
+
+Core Skills
+Python, Go, PostgreSQL, Kafka, Terraform, Kubernetes
+
+Training
+B.S. Computer Science, Eastmoor State University, 2015
+
+SYNTHETIC SAMPLE. Fictional person and companies.

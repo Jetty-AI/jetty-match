@@ -1,0 +1,20 @@
+Tobias Wren-Achebe
+Member of Technical Staff
+Remote (Denver, CO)
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Infrastructure generalist who likes boring, reliable systems.
+
+EXPERIENCE
+Member of Technical Staff, Infrastructure | Lumen Fold Labs | Mar 2018 - Present
+- Designed multi-region GKE platform serving 40k requests per second; on-call lead for the platform rotation
+- Moved all infra to Terraform and Atlantis; drift incidents went from weekly to near zero
+- Built Go-based deploy controller and canary analysis; rollback time cut to under 2 minutes
+- Cut cloud bill 27% through rightsizing and spot node pools
+
+Linux Administrator | Orchard Data Co. | Jun 2014 - Feb 2018
+- Administered 400 CentOS servers; Puppet configuration management; Nagios to Prometheus migration
+
+EDUCATION
+B.S. Information Systems, University of Colorado Denver, 2014

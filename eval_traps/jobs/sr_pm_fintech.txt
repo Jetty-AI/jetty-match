@@ -1,0 +1,23 @@
+Senior Product Manager, Payments
+Brightquay Financial (fictional) - New York, NY (hybrid)
+
+Brightquay builds payment and treasury tools for mid-sized businesses. We are looking for a Senior PM to lead our money movement product area (ACH, wires, real-time payments and card payouts).
+
+What you will own
+- Roadmap ownership for money movement: you set priorities, make tradeoffs and say no.
+- Discovery with finance teams at customer companies; turning messy problems into crisp specs.
+- Partnering with engineering, risk, compliance and our sponsor banks to ship regulated features.
+- Defining success metrics and reporting on adoption, payment volume and failure rates.
+
+Requirements
+- At least seven years of product management experience building software products.
+- Meaningful time in fintech, payments, banking or another regulated financial domain.
+- A track record of shipping B2B products end to end, from discovery through launch.
+- Comfort working with engineers on APIs and system tradeoffs.
+
+Nice to have
+- Experience with NACHA rules, card networks, or bank partnerships.
+- Prior engineering, analytics or consulting background.
+- Experience mentoring other PMs.
+
+Level: Senior (individual contributor). Reports to the Director of Product.

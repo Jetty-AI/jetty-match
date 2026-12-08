@@ -1,0 +1,16 @@
+Omar Haddad
+Senior Data Scientist
+Remote (Hartford, CT)
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Brightwater Health Insurance - Senior Data Scientist
+Jan 2025 - Present
+- Program evaluation on claims data using diff-in-diff.
+
+Brightwater Health Insurance - Data Scientist
+Jun 2023 - Dec 2024
+- Built utilization models in Python.
+
+EDUCATION
+M.S. Data Science, University of Connecticut, 2023

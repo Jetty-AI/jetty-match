@@ -1,0 +1,23 @@
+Priyanka Holloway
+Reliability Engineer
+Atlanta, GA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Production engineering for consumer apps at scale.
+
+EXPERIENCE
+Reliability Engineer | Vesper Social | Jan 2021 - Present
+- Own observability: Datadog, OpenTelemetry tracing across 180 microservices
+- Ran chaos game days; found and fixed 11 single points of failure before launch
+- Kubernetes autoscaling rework with Karpenter, saving $1.1M annually
+
+Production Engineer | Vesper Social | Sept 2018 to Dec 2020
+- Built GitHub Actions CI/CD for 60 repos; Terraform for AWS networking
+- Primary on-call for checkout services; led 9 Sev1 incident responses
+
+Support Engineer | Breadline Systems | 2016-2018
+- Linux and network troubleshooting for hosted customers; Python tooling
+
+EDUCATION
+B.S. Computer Science, Georgia State University, 2016

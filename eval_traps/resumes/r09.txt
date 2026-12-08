@@ -1,0 +1,23 @@
+Jasmine Toure
+Senior Software Engineer
+Charlotte, NC
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Brightfern Labs - Senior Software Engineer
+Aug 2024 - Present
+- Build Go services on Postgres deployed on Kubernetes.
+- Helped design the retry logic for the webhook delivery service.
+
+Brightfern Labs - Software Engineer
+Sep 2023 - Jul 2024
+- Python API work on the customer portal.
+
+Codeforge Academy - Bootcamp Graduate
+Jan 2023 - Jun 2023
+
+EDUCATION
+B.A. Psychology, UNC Charlotte, 2022
+
+SKILLS
+Go, Python, PostgreSQL, Kubernetes, Docker

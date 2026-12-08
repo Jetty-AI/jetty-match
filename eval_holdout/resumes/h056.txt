@@ -1,0 +1,20 @@
+Rafael Montoyo-Birch
+Austin, TX | rafael@example.com
+
+SUMMARY
+Hands-on staff engineer focused on correctness in financial systems.
+
+EXPERIENCE
+Staff Engineer, Cindervale Bank Technology  (Apr 2018 to Present)
+- Tech lead for core ledger services in Go; double-entry model across 14 currencies
+- Drove adoption of event sourcing on a streaming platform; designed replay tooling
+- Hands-on: ships code weekly; mentors 6 engineers
+
+Senior Engineer, Mapleworth Insurance Digital  (Aug 2013 to Mar 2018)
+- Python claims-processing APIs on PostgreSQL; query tuning and connection pooling
+- Containerised services onto Kubernetes
+
+SKILLS
+Go, Python, PostgreSQL, Kubernetes, event sourcing
+
+SYNTHETIC SAMPLE. Fictional person and companies.

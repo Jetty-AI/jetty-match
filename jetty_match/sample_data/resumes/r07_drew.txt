@@ -1,0 +1,17 @@
+Drew Hart
+Senior Product Manager
+New York
+
+SYNTHETIC SAMPLE RESUME. This person and these companies are fictional.
+
+Summary: 9 years of experience. Led payments and credit card products at a fintech company. Shipped an LLM support assistant (generative AI).
+
+Experience
+Fictional Co R07, Senior Product Manager, Jan 2021 - Present
+- Led payments and credit card products at a fintech company. Shipped an LLM support assistant (generative AI). Day to day work used Product Management, Roadmapping, A/B Testing.
+Example Corp, Product Manager, Jan 2017 - Dec 2020
+- Delivered projects using SQL, User Research, Stakeholder Management, LLM.
+
+Skills: Product Management, Roadmapping, A/B Testing, SQL, User Research, Stakeholder Management, LLM
+
+Education: Bachelor of Science, Fictional State University

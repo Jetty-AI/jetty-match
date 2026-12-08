@@ -1,0 +1,17 @@
+Logan Pierce
+Machine Learning Engineer
+Seattle
+
+SYNTHETIC SAMPLE RESUME. This person and these companies are fictional.
+
+Summary: 6 years of experience. NLP and LLM pipelines for healthcare documents (EHR).
+
+Experience
+Fictional Co R15, Machine Learning Engineer, Jan 2023 - Present
+- NLP and LLM pipelines for healthcare documents (EHR). Day to day work used Python, PyTorch, NLP.
+Example Corp, Machine Learning Engineer, Jan 2020 - Dec 2022
+- Delivered projects using LLM, AWS, Docker, Machine Learning.
+
+Skills: Python, PyTorch, NLP, LLM, AWS, Docker, Machine Learning
+
+Education: Bachelor of Science, Fictional State University

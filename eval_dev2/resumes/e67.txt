@@ -1,0 +1,17 @@
+Hannah Lindqvist
+Software Engineer II
+Portland, OR
+
+Profile: Generalist engineer, mostly backend, some data infra.
+
+Nimbuspoint Analytics | Software Engineer II | Jan 2022 - Present
+- Built Go ingestion workers consuming Kafka topics into Postgres and S3-compatible storage
+- Rewrote Python batch jobs as streaming services; freshness from hours to minutes
+Pebblecart | Software Engineer | May 2018 - Dec 2021
+- Python (Django) and some Go for checkout and promotions APIs
+- Debugged production incidents in a 12-person on-call rotation
+Pebblecart | Engineering Intern | Summer 2017
+
+Education: B.A. Mathematics, Westmoor College, 2018
+
+SYNTHETIC SAMPLE. Fictional person and companies.

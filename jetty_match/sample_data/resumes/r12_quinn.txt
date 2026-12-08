@@ -1,0 +1,17 @@
+Quinn Ash
+Senior Product Manager
+London
+
+SYNTHETIC SAMPLE RESUME. This person and these companies are fictional.
+
+Summary: 8 years of experience. Built AI and machine learning features for a healthcare platform.
+
+Experience
+Fictional Co R12, Senior Product Manager, Jan 2022 - Present
+- Built AI and machine learning features for a healthcare platform. Day to day work used Product Management, Machine Learning.
+Example Corp, Product Manager, Jan 2018 - Dec 2021
+- Delivered projects using LLM, Roadmapping, SQL.
+
+Skills: Product Management, Machine Learning, LLM, Roadmapping, SQL
+
+Education: Bachelor of Science, Fictional State University

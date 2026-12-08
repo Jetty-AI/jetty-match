@@ -1,0 +1,21 @@
+Tobias Wainwright
+Principal Engineer, Recommendations
+Remote (Toronto, ON)
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Cobbleton Marketplace - Principal Engineer, Recommendations
+Mar 2019 - Present
+- Architect of the personalization stack: candidate retrieval, deep ranking models and real-time model serving.
+- Built the online feature platform (streaming features, point-in-time correct training data).
+- Run distributed training on 64-GPU jobs; drove the move from TensorFlow to PyTorch.
+
+Hearthline Ads - Senior Engineer, Ads Prediction
+2013 - 2019
+- Click-through prediction models serving 2B predictions per day under a 10ms budget.
+
+Quillon Software - Software Developer
+2011 - 2013
+
+EDUCATION
+Ph.D. Computer Science (machine learning), University of Toronto, 2011

@@ -1,0 +1,14 @@
+Thandiwe Kowalczyk
+Physics Graduate
+Princeton, NJ
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Physics grad who writes a lot of Python.
+
+EXPERIENCE
+Research Software Assistant | Plasma Physics Lab | Sept 2024 to May 2026
+- Python simulation code; added unit tests and CI
+
+EDUCATION
+B.S. Physics, Rutgers University, 2026

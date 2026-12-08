@@ -1,0 +1,18 @@
+Kirill Ashdown
+Remote | kirill@example.com
+
+About
+Backend engineer with 10+ years of experience architecting distributed systems at scale.
+
+Professional Experience
+Software Developer at Lumenbright Apps, 2023 - Current
+  Python APIs for a scheduling app; wrote unit tests
+  Fixed bugs in PostgreSQL queries
+
+Developer Intern at Lumenbright Apps, 2022 - 2022
+  Front-end tickets
+
+Tools
+Python, Go, Kafka, PostgreSQL, Kubernetes
+
+SYNTHETIC SAMPLE. Fictional person and companies.

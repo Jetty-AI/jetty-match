@@ -1,0 +1,12 @@
+Anselm Varga
+Portland area | anselm@example.com
+
+WORK
+Senior Java Engineer at Thornbury Clearing House, 2017-10 - Present
++ JVM microservices for trade clearing; Oracle-style relational schema tuning
++ Kafka streams for settlement events; on-call lead
+
+Java Developer at Pinecrest Logistics, 2014-01 - 2017-09
++ Spring services and batch jobs
+
+SYNTHETIC SAMPLE. Fictional person and companies.

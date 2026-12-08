@@ -1,0 +1,22 @@
+Hannah Lindqvist
+Senior Backend Engineer
+Portland, OR
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Mossgate Health Billing - Senior Backend Engineer
+Apr 2021 - Present
+- Lead engineer on the claims submission platform (Python, Django, FastAPI, PostgreSQL).
+- Designed retry and dead-letter handling for clearinghouse integrations; reduced lost claims to zero.
+- Run services on Kubernetes with ArgoCD; mentor three engineers.
+
+Pebblecrest Analytics - Software Engineer
+Jul 2018 - Mar 2021
+- Built ingestion workers in Python with Celery and RabbitMQ.
+- Wrote Terraform modules for our AWS environment.
+
+EDUCATION
+B.S. Computer Engineering, Oregon State University, 2018
+
+SKILLS
+Python, Django, FastAPI, PostgreSQL, Kubernetes, Celery, AWS, Terraform

@@ -1,0 +1,8 @@
+Senior Backend Engineer
+Fictional company: Ledgerly (fintech payments, Remote)
+We are hiring a senior backend engineer to build payment and ledger services.
+You have 6+ years building backend systems in Python with Postgres, Kafka, AWS and Docker.
+Kubernetes and REST API design are a plus.
+Must have: Python, Postgres
+
+SYNTHETIC SAMPLE JOB. This company is fictional.

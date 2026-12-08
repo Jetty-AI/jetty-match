@@ -1,0 +1,17 @@
+Yara Benedetti
+Student, Mathematics and CS
+Pittsburgh, PA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Graduating senior with two internships.
+
+EXPERIENCE
+Software Intern | Ironbridge Robotics | May 2026 - Aug 2026
+- C++ and Python path planning tests
+
+Data Engineering Intern | Allegheny Insurance | Jun 2025 - Aug 2025
+- Python ETL into Postgres
+
+EDUCATION
+B.S. Mathematics, minor in Computer Science, University of Pittsburgh, expected May 2027

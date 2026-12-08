@@ -1,0 +1,22 @@
+Camille Okafor-Reyes
+UI Developer
+Austin, TX
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+UI developer focused on accessible React apps.
+
+EXPERIENCE
+UI Developer | Juniper Lane Insurance | Sept 2021 - Present
+- Build React + TypeScript quoting flow used by 400k customers a month
+- Led WCAG 2.1 AA remediation; axe violations down 92%
+- Added React Testing Library and Playwright suites, 80% coverage
+
+Web Development Intern | Juniper Lane Insurance | Jun 2021 - Aug 2021
+- Built HTML/CSS email templates
+
+EDUCATION
+B.S. Computer Science, University of Texas at Austin, 2021
+
+SKILLS
+React, TypeScript, CSS, Jest, Playwright, GraphQL

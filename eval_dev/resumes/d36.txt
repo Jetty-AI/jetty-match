@@ -1,0 +1,18 @@
+Leilani Fortescue
+Data Science Manager
+Remote (Indianapolis, IN)
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Manager of a data science team in retail.
+
+EXPERIENCE
+Data Science Manager | Larkspur Market | 2021-Present
+- Manage 6 data scientists; forecasting and pricing
+- Partnered with data engineering on feature store
+
+Senior Data Scientist | Larkspur Market | 2016-2021
+- Churn and assortment models
+
+EDUCATION
+Ph.D. Operations Research, Purdue University, 2016

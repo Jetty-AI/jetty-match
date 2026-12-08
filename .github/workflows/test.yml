@@ -1,0 +1,34 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04  # ubuntu-latest no longer offers Python 3.9
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -c requirements.lock -e ".[dev]"
+      - run: mypy --strict --ignore-missing-imports jetty_match
+      - run: ruff check .
+      - run: pytest -q
+      - run: python -m jetty_match.evaluate --gate
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Known vulnerabilities in dependencies
+        run: pip install -e . pip-audit && pip-audit --skip-editable
+      - name: Secrets committed by mistake
+        run: docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:v8.18.4 detect --source /repo --redact --no-banner
+      - name: Known vulnerabilities in the pinned versions
+        run: pip-audit --disable-pip --no-deps -r requirements.lock

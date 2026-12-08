@@ -1,0 +1,15 @@
+Gideon Marsh
+Austin, TX | gideon@example.com
+
+WORK
+Senior Business Analyst at Fairhaven Billing Systems, 2021-05 - Present
++ Gather requirements from customers for B2B invoicing SaaS; write user stories
++ Support PM with backlog grooming and release notes
+
+Business Analyst at Corvid Insurance, 2018-09 - 2021-04
++ Process maps; UAT
+
+TECH
+SQL, requirements, user stories
+
+SYNTHETIC SAMPLE. Fictional person and companies.

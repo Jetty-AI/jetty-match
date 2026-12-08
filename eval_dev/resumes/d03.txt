@@ -1,0 +1,19 @@
+Kyle Brannigan
+IT Support Specialist (aspiring SRE)
+Columbus, OH
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Passionate about SRE, DevOps, Kubernetes, Terraform, AWS, GCP, Azure, Prometheus, SLOs, chaos engineering and cloud native reliability.
+
+EXPERIENCE
+IT Support Specialist | Midstate Dental Group | 2017-Present
+- Reset passwords and imaged laptops for 12 clinics
+- Managed printer fleet and phone system
+- Handled 40 tickets per day
+
+EDUCATION
+A.A.S. Network Administration, Columbus State Community College, 2016
+
+SKILLS
+Kubernetes, Terraform, AWS, GCP, Azure, Docker, Helm, Prometheus, Grafana, SRE, SLOs, Go, Python, Ansible, Chaos Engineering

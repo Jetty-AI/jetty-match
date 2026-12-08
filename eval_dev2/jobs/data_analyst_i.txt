@@ -1,0 +1,19 @@
+Data Analyst I
+Department: Analytics
+Level: Junior / Entry level
+Location: Chicago, IL (hybrid, 3 days in office)
+
+About the role
+Join our analytics team supporting marketing and customer operations. You will answer business questions with data, build and maintain dashboards, and learn from senior analysts.
+
+Required
+- Roughly a year or two of hands-on analytics experience; internships and co-ops count
+- Working SQL (joins, aggregations, window functions are a plus)
+- Comfort with spreadsheets (pivot tables, lookups)
+- Experience building reports or dashboards in a BI tool such as Tableau, Looker or Power BI
+- Clear written communication of findings to non-technical partners
+
+Preferred
+- Python or R for analysis
+- Exposure to A/B testing or basic statistics
+- Bachelor's degree in a quantitative field or equivalent practical experience

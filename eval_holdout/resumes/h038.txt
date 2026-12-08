@@ -1,0 +1,14 @@
+Renata Szabo
+Austin, TX | renata@example.com
+
+SUMMARY
+Analyst with 3 years of analytics experience in SQL and dashboards.
+
+EXPERIENCE
+Shift Lead, Moonlark Diner  (Jan 2022 to Present)
+- Scheduling and cash handling
+
+Business Analytics Intern, Kettering Supply  (Jun 2024 to Jan 2025)
+- Wrote SQL to pull vendor fill rates; built one dashboard
+
+SYNTHETIC SAMPLE. Fictional person and companies.

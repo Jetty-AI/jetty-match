@@ -1,0 +1,22 @@
+Engineering Manager, Platform
+Copperfield Logistics Tech (fictional) - Atlanta, GA (hybrid)
+
+We are looking for an Engineering Manager to lead our platform team of eight engineers that owns developer infrastructure, CI/CD, and shared backend services.
+
+What you will do
+- Hire, coach and grow a team of 6 to 10 software engineers; run 1:1s and performance reviews.
+- Partner with product and other teams to plan quarterly work and deliver reliably.
+- Stay close enough to the technology to guide architecture and review designs.
+- Build a healthy on-call and incident culture.
+
+Requirements
+- At least eight years in software engineering overall.
+- A minimum of three years directly managing software engineers (direct reports, hiring, performance management).
+- Hands-on background as a software engineer before moving into management.
+- Experience with cloud infrastructure and modern delivery practices.
+
+Nice to have
+- Platform, infrastructure or developer productivity teams.
+- Experience scaling a team through rapid hiring.
+
+Level: Engineering Manager (first or second-line). Reports to the VP of Engineering.

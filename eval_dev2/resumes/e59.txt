@@ -1,0 +1,15 @@
+Megan O'Rourke
+Operations Analyst
+Naperville, IL
+
+EXPERIENCE
+Prairie Outfitters (regional retailer), Operations Analyst, March 2025 - Present
+- Maintain store labor and sales models in Excel (pivot tables, INDEX/MATCH)
+- Learning SQL; write basic queries against the sales database for weekly reports
+- Built a Tableau view of shrink by store for regional managers
+Prairie Outfitters, Assistant Store Manager, 2022 - 2025
+
+EDUCATION
+B.S. Management, Fox River College, 2022
+
+SYNTHETIC SAMPLE. Fictional person and companies.

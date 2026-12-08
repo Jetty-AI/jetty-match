@@ -1,0 +1,22 @@
+Kevin Sorensen
+Aspiring Data Analyst
+Remote
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Data analyst skilled in SQL, Python, R, Tableau, Looker, Power BI, Excel, Spark, Hadoop, Airflow, dbt, Snowflake, machine learning, deep learning, statistics, A/B testing, retail analytics and e-commerce.
+
+EXPERIENCE
+Brickyard Electronics - Retail Sales Associate
+2022 - Present
+- Assisted customers and handled register.
+
+Datapath Bootcamp - Student
+Jan 2026 - Apr 2026
+- Completed course projects on a sample sales dataset.
+
+EDUCATION
+High school diploma
+
+SKILLS
+SQL, Python, R, Tableau, Looker, Power BI, Excel, Google Sheets, Spark, Hadoop, Airflow, dbt, Snowflake, BigQuery, pandas, scikit-learn, TensorFlow, statistics, dashboards

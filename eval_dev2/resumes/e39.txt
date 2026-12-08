@@ -1,0 +1,14 @@
+Alicia Montgomery
+Full Stack Engineer
+Brooklyn, NY
+
+Lumenhouse Studio | Full Stack Engineer | Apr 2020 - Present
+- Lead on React/TypeScript dashboard used by 20k merchants
+- Built Node.js (Express) endpoints and Postgres migrations for reporting features
+Tinderbox Digital | Front-End Developer | Oct 2017 - Mar 2020
+- Marketing sites and design system components in React
+
+Education: B.F.A. Interactive Media, Hudson Arts College, 2017
+Skills: React, TypeScript, Node.js, PostgreSQL, GraphQL, CSS
+
+SYNTHETIC SAMPLE. Fictional person and companies.

@@ -1,0 +1,18 @@
+Mei-Lin Abernathy
+RF Front-End Engineer
+San Diego, CA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Hardware engineer designing RF front-end modules for 5G handsets.
+
+EXPERIENCE
+RF Front-End Engineer | Wavecrest Semiconductor | Jan 2022 - Present
+- Design LNA and power amplifier matching networks
+- Characterize modules on network analyzers
+
+Associate Hardware Engineer | Wavecrest Semiconductor | 2020-2021
+- PCB layout review
+
+EDUCATION
+M.S. Electrical Engineering, UC San Diego, 2020

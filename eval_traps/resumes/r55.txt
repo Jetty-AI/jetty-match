@@ -1,0 +1,20 @@
+Stephanie Okonkwo
+Engineering Manager
+Atlanta, GA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Trailbridge Freight - Engineering Manager, Infrastructure
+Mar 2021 - Present
+- Manage 9 engineers on CI/CD, internal developer platform and shared services.
+- Hired 6 engineers; promoted 3; run performance reviews and on-call health.
+
+Trailbridge Freight - Senior Software Engineer
+2017 - 2021
+- Built deployment tooling in Go; led Kubernetes migration.
+
+Ashmont Software - Software Engineer
+2014 - 2017
+
+EDUCATION
+B.S. Computer Science, Georgia Tech, 2014

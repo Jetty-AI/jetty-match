@@ -1,0 +1,58 @@
+{
+  "sre_senior": {
+    "d03": "Keyword stuffer: help desk technician with Kubernetes/Terraform/SRE in skills list only",
+    "d22": "Years trap: summary claims 10+ years DevOps; dates show about 3 years (intern 2022, engineer since Aug 2023)",
+    "d31": "Wrong field, same title: mechanical 'Site Reliability Engineer' at a power plant (vibration analysis, turbines)",
+    "d33": "Seniority trap (too senior): VP of Infrastructure, 8 years purely executive, not hands-on",
+    "d53": "Synonym fit: 'Member of Technical Staff, Infrastructure' title, no SRE/DevOps keyword in title",
+    "d67": "Synonym fit: 'Production Engineer' then 'Reliability Engineer' (software) titles"
+  },
+  "frontend_mid": {
+    "d09": "Seniority trap (too senior): Principal Frontend Architect, 15 years, leading an org",
+    "d21": "Seniority trap (too junior): bootcamp grad, about 6 months contract work",
+    "d38": "Synonym fit: 'UI Developer' title",
+    "d48": "Years trap: titled Senior Frontend Engineer, summary says 5 years; dates show about 1.9 years",
+    "d54": "Wrong field, same title: RF 'Front-End Engineer' designing analog radio circuits",
+    "d56": "Synonym fit: 'Software Engineer II, Web' title",
+    "d61": "Keyword stuffer: Java backend developer listing React/TypeScript/Next.js in skills only"
+  },
+  "head_of_data": {
+    "d04": "Keyword stuffer and too junior: 2-year data analyst with data leadership buzzwords",
+    "d07": "Synonym fit: 'VP, Data & Insights' at a mid-size e-commerce company",
+    "d12": "Wrong field, similar title: 'Head of Data Center Operations' (facilities, power, cooling)",
+    "d15": "Seniority trap (too junior): Senior Data Analyst, 6 years, no management",
+    "d37": "Synonym fit: 'Head of Analytics' title",
+    "d68": "Years trap: 'Director of Data' at 8-person startup, summary says 15 years; dates show about 7.5 years total"
+  },
+  "uxr_senior": {
+    "d10": "Seniority trap (too junior): associate researcher, about 1.5 years",
+    "d32": "Keyword stuffer: graphic designer listing UX research methods in skills only",
+    "d40": "Synonym fit: 'Design Researcher' title",
+    "d47": "Wrong field, same title: 'Senior Researcher' in a polymer materials lab",
+    "d60": "Years trap: Senior UX Researcher title, summary says 8 years; dates show about 2.6 years",
+    "d66": "Synonym fit: 'Research Lead, Product Insights'"
+  },
+  "swe_newgrad": {
+    "d01": "Seniority trap (too senior): 9-year senior engineer",
+    "d18": "Years/seniority trap: title says 'Junior Developer' but dates show 7+ years",
+    "d23": "Keyword stuffer: marketing coordinator listing Python/Java/React in skills only",
+    "d41": "Synonym fit: 'Graduate Engineer' title",
+    "d64": "Wrong field, same level title: 'Junior Engineer' in civil/structural engineering"
+  },
+  "fpa_senior": {
+    "d19": "Synonym fit: 'Business Finance Partner' / 'Financial Analyst II'",
+    "d34": "Synonym fit: 'FP&A Manager' title at mid-size company (still in years range)",
+    "d39": "Seniority trap (too senior): VP Finance/CFO with 22 years",
+    "d44": "Years trap: Senior Financial Analyst title, summary claims 6+ years; dates show about 2.4 years",
+    "d63": "Wrong field, same title: 'Senior Analyst, Financial Crimes' (AML investigations)",
+    "d65": "Keyword stuffer: AP clerk listing FP&A terms in skills only"
+  },
+  "csm_saas": {
+    "d13": "Synonym fit: 'Client Success Lead' title",
+    "d17": "Synonym fit: 'Technical Account Manager' / 'Account Manager, Customer Success'",
+    "d26": "Years trap: summary claims 6 years in CS; dates show about 1.9 years (SDR then CSM)",
+    "d28": "Seniority trap (too senior): VP Customer Success leading 60 people",
+    "d50": "Wrong field, same title: 'Customer Success Manager' at a residential solar installer",
+    "d69": "Keyword stuffer: retail associate listing Gainsight/NRR/churn in skills only"
+  }
+}

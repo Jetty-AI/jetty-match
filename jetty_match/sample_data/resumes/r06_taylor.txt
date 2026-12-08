@@ -1,0 +1,17 @@
+Taylor Reed
+Frontend Engineer
+Seattle
+
+SYNTHETIC SAMPLE RESUME. This person and these companies are fictional.
+
+Summary: 5 years of experience. Design systems and dashboards for a SaaS analytics product.
+
+Experience
+Fictional Co R06, Frontend Engineer, Jan 2023 - Present
+- Design systems and dashboards for a SaaS analytics product. Day to day work used TypeScript, React.
+Example Corp, Frontend Engineer, Jan 2021 - Dec 2022
+- Delivered projects using GraphQL, Figma, CI/CD.
+
+Skills: TypeScript, React, GraphQL, Figma, CI/CD
+
+Education: Bachelor of Science, Fictional State University

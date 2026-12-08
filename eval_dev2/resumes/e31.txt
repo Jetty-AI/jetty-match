@@ -1,0 +1,15 @@
+Jordan Whitfield
+Reporting Analyst
+Milwaukee, WI
+
+Experience
+Tallgrass Insurance | Reporting Analyst | 10/2025 - present
+- Own monthly claims reporting; SQL Server queries feeding Power BI
+- Automated a manual Excel report (XLOOKUP, pivots) saving the ops team ~6 hours a week
+Tallgrass Insurance | Business Analytics Co-op | 01/2025 - 06/2025
+- Built a Power BI dashboard for call center handle time
+
+Education
+B.S. Business Analytics, Northshore University, 2025
+
+SYNTHETIC SAMPLE. Fictional person and companies.

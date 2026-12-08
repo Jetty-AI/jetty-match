@@ -1,0 +1,8 @@
+# Never copy real data, keys or the local database into an image.
+.git
+.venv
+.env
+real_data
+**/*.db
+**/*_tokens.json
+**/__pycache__

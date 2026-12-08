@@ -1,0 +1,275 @@
+{
+ "p01": {
+  "level": "senior",
+  "field": "engineering",
+  "years": 7,
+  "skills": [
+   "python",
+   "postgres",
+   "kafka"
+  ]
+ },
+ "p02": {
+  "level": null,
+  "field": "analytics",
+  "years": 3,
+  "skills": [
+   "sql",
+   "excel"
+  ]
+ },
+ "p03": {
+  "level": null,
+  "field": "product",
+  "years": 3,
+  "skills": [
+   "roadmapping",
+   "sql"
+  ]
+ },
+ "p04": {
+  "level": "lead",
+  "field": "engineering",
+  "years": 11,
+  "skills": [
+   "go",
+   "kubernetes"
+  ]
+ },
+ "p05": {
+  "level": "junior",
+  "field": "analytics",
+  "years": 1,
+  "skills": [
+   "sql",
+   "excel"
+  ]
+ },
+ "p06": {
+  "level": "senior",
+  "field": "design",
+  "years": 7,
+  "skills": [
+   "figma",
+   "prototyping"
+  ]
+ },
+ "p07": {
+  "level": null,
+  "field": "sales",
+  "years": 3,
+  "skills": [
+   "negotiation",
+   "salesforce"
+  ]
+ },
+ "p08": {
+  "level": "senior",
+  "field": "data",
+  "years": 7,
+  "skills": [
+   "python",
+   "statistics"
+  ]
+ },
+ "p09": {
+  "level": null,
+  "field": "people",
+  "years": 11,
+  "skills": [
+   "compensation",
+   "employee relations"
+  ]
+ },
+ "p10": {
+  "level": "senior",
+  "field": "finance",
+  "years": 7,
+  "skills": [
+   "excel",
+   "financial modeling"
+  ]
+ },
+ "p11": {
+  "level": "senior",
+  "field": "engineering",
+  "years": 7,
+  "skills": [
+   "python",
+   "postgres",
+   "kafka"
+  ]
+ },
+ "p12": {
+  "level": null,
+  "field": "analytics",
+  "years": 3,
+  "skills": [
+   "sql",
+   "excel"
+  ]
+ },
+ "p13": {
+  "level": null,
+  "field": "product",
+  "years": 3,
+  "skills": [
+   "roadmapping",
+   "sql"
+  ]
+ },
+ "p14": {
+  "level": "lead",
+  "field": "engineering",
+  "years": 11,
+  "skills": [
+   "go",
+   "kubernetes"
+  ]
+ },
+ "p15": {
+  "level": "junior",
+  "field": "analytics",
+  "years": 1,
+  "skills": [
+   "sql",
+   "excel"
+  ]
+ },
+ "p16": {
+  "level": "senior",
+  "field": "design",
+  "years": 7,
+  "skills": [
+   "figma",
+   "prototyping"
+  ]
+ },
+ "p17": {
+  "level": null,
+  "field": "sales",
+  "years": 3,
+  "skills": [
+   "negotiation",
+   "salesforce"
+  ]
+ },
+ "p18": {
+  "level": "senior",
+  "field": "data",
+  "years": 7,
+  "skills": [
+   "python",
+   "statistics"
+  ]
+ },
+ "p19": {
+  "level": null,
+  "field": "people",
+  "years": 11,
+  "skills": [
+   "compensation",
+   "employee relations"
+  ]
+ },
+ "p20": {
+  "level": "senior",
+  "field": "finance",
+  "years": 7,
+  "skills": [
+   "excel",
+   "financial modeling"
+  ]
+ },
+ "p21": {
+  "level": "senior",
+  "field": "engineering",
+  "years": 7,
+  "skills": [
+   "python",
+   "postgres",
+   "kafka"
+  ]
+ },
+ "p22": {
+  "level": null,
+  "field": "analytics",
+  "years": 3,
+  "skills": [
+   "sql",
+   "excel"
+  ]
+ },
+ "p23": {
+  "level": null,
+  "field": "product",
+  "years": 3,
+  "skills": [
+   "roadmapping",
+   "sql"
+  ]
+ },
+ "p24": {
+  "level": "lead",
+  "field": "engineering",
+  "years": 11,
+  "skills": [
+   "go",
+   "kubernetes"
+  ]
+ },
+ "p25": {
+  "level": "junior",
+  "field": "analytics",
+  "years": 1,
+  "skills": [
+   "sql",
+   "excel"
+  ]
+ },
+ "p26": {
+  "level": "senior",
+  "field": "design",
+  "years": 7,
+  "skills": [
+   "figma",
+   "prototyping"
+  ]
+ },
+ "p27": {
+  "level": null,
+  "field": "sales",
+  "years": 3,
+  "skills": [
+   "negotiation",
+   "salesforce"
+  ]
+ },
+ "p28": {
+  "level": "senior",
+  "field": "data",
+  "years": 7,
+  "skills": [
+   "python",
+   "statistics"
+  ]
+ },
+ "p29": {
+  "level": null,
+  "field": "people",
+  "years": 11,
+  "skills": [
+   "compensation",
+   "employee relations"
+  ]
+ },
+ "p30": {
+  "level": "senior",
+  "field": "finance",
+  "years": 7,
+  "skills": [
+   "excel",
+   "financial modeling"
+  ]
+ }
+}

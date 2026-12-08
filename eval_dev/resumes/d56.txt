@@ -1,0 +1,19 @@
+Ravi Sundqvist
+Software Engineer II
+Remote (Minneapolis, MN)
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Web engineer on product teams.
+
+EXPERIENCE
+Software Engineer II, Web | Hollowtree Learning | Mar 2023 - Present
+- Own Next.js course player; improved LCP from 4.1s to 1.8s
+- Contributed 20 components to the internal design system
+- Integrate GraphQL APIs with Apollo
+
+Software Engineer I | Hollowtree Learning | Jul 2021 - Feb 2023
+- React + TypeScript features for teacher dashboard; Jest tests
+
+EDUCATION
+B.S. Software Engineering, University of Minnesota, 2021

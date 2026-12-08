@@ -1,0 +1,17 @@
+Sofia Petrakis
+Lead Data Scientist, Product Analytics
+Los Angeles, CA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Starmoor Streaming - Lead Data Scientist, Product Analytics
+Mar 2019 - Present
+- Lead analytics for the recommendations product; design and read out A/B tests.
+- Built metrics frameworks and executive dashboards in Looker.
+
+Starmoor Streaming - Data Scientist
+2015 - 2019
+- Retention analysis, survey analysis and forecasting in R.
+
+EDUCATION
+M.A. Economics, UCLA, 2015

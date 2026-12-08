@@ -1,0 +1,17 @@
+Reese Ortiz
+Data Engineer
+Denver
+
+SYNTHETIC SAMPLE RESUME. This person and these companies are fictional.
+
+Summary: 5 years of experience. Pipelines for a logistics and supply chain company.
+
+Experience
+Fictional Co R17, Data Engineer, Jan 2023 - Present
+- Pipelines for a logistics and supply chain company. Day to day work used Python, Spark, Airflow.
+Example Corp, Data Engineer, Jan 2021 - Dec 2022
+- Delivered projects using Snowflake, dbt, SQL.
+
+Skills: Python, Spark, Airflow, Snowflake, dbt, SQL
+
+Education: Bachelor of Science, Fictional State University

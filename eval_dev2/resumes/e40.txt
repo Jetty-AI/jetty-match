@@ -1,0 +1,15 @@
+Arjun Mehta
+Senior Data Scientist
+Chicago, IL
+
+Experience
+Clearwave Lending | Senior Data Scientist | 2021 - Present
+- Lead credit risk modeling (gradient boosting) for a $2B loan book; manage 2 data scientists
+- Set up the experimentation platform used for 120+ A/B tests per year
+Clearwave Lending | Data Scientist | 2018 - 2021
+Ridgeback Consulting | Analyst | 2017 - 2018
+
+Education
+Ph.D. Statistics, Eastlake University, 2017
+
+SYNTHETIC SAMPLE. Fictional person and companies.

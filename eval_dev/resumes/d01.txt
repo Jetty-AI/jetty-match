@@ -1,0 +1,17 @@
+Helena Voss
+Senior Software Engineer
+Brooklyn, NY
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Senior engineer, payments and APIs.
+
+EXPERIENCE
+Senior Software Engineer | Strata Pay | 2020-Present
+- Tech lead for ledger service
+
+Software Engineer | Quickstep | 2017-2020
+- Java microservices
+
+EDUCATION
+B.S. Computer Science, NYU, 2017

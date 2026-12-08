@@ -1,0 +1,17 @@
+Dr. Samuel Oyelaran
+Health Outcomes Researcher
+Philadelphia, PA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Keystone Clinical Research Institute - Principal Biostatistician
+2019 - Present
+- Lead observational studies on EHR data; propensity score matching, instrumental variables, interrupted time series.
+- Author of 15 peer-reviewed outcomes papers; work daily with physicians.
+
+Harrowfield Pharma - Biostatistician
+2016 - 2019
+- Real-world evidence analyses in R and SAS on claims databases.
+
+EDUCATION
+Ph.D. Biostatistics, University of Pennsylvania, 2016

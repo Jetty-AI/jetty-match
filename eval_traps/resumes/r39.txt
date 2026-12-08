@@ -1,0 +1,12 @@
+Mei Lin Tran
+Data Scientist
+Cambridge, MA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Wellstride Health - Data Scientist
+Jul 2024 - Present
+- Analyze claims data for a diabetes program; built matched cohort analysis in R.
+
+EDUCATION
+M.P.H. Epidemiology, Harvard T.H. Chan School of Public Health, 2024

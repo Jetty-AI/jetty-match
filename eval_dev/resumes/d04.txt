@@ -1,0 +1,18 @@
+Tyler Okonkwo-Banks
+Data Analyst
+Chicago, IL
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Strategic data leader driving data strategy, ML, governance, Snowflake, dbt, Looker, team building and executive storytelling.
+
+EXPERIENCE
+Data Analyst | Rivet Coffee Co. | Sept 2024 - Present
+- Build weekly sales dashboards in Looker
+- Write SQL for store managers
+
+EDUCATION
+B.S. Business Analytics, Loyola University Chicago, 2024
+
+SKILLS
+Data Strategy, Leadership, Snowflake, dbt, Looker, Python, ML, Data Governance, Executive Communication

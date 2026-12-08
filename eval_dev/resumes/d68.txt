@@ -1,0 +1,18 @@
+Sienna Marchetti
+Director of Data
+Boston, MA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Data executive with 15 years of experience leading data organizations.
+
+EXPERIENCE
+Director of Data | Pollen AI | 2022-Present
+- Lead data at 8-person startup; manage 2 analysts
+- Set up Fivetran and BigQuery
+
+Data Analyst | Mistral Bay Capital | Jun 2019 - Dec 2021
+- Excel and SQL reporting
+
+EDUCATION
+B.A. Economics, Boston University, 2019

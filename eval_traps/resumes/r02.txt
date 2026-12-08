@@ -1,0 +1,23 @@
+Chloe Barrington
+Recent Graduate, Data Analytics
+Boulder, CO
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Summitline Gear - Data Analytics Intern
+May 2025 - Aug 2025
+- Wrote SQL queries against Snowflake to analyze return rates by product category.
+- Built a Tableau dashboard for the merchandising team, now used weekly.
+
+University of Colorado Office of Institutional Research - Student Analyst
+Sep 2023 - May 2025
+- Cleaned enrollment data in Excel and R; built pivot-table reports for deans.
+
+Greenhook Coffee - Barista
+2021 - 2023
+
+EDUCATION
+B.S. Applied Mathematics, University of Colorado Boulder, 2025
+
+SKILLS
+SQL, Tableau, Excel, R, Python (pandas)

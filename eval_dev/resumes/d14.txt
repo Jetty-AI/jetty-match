@@ -1,0 +1,22 @@
+Ezekiel Thornbury
+Senior Director, Data Platform
+Minneapolis, MN
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Builds data platforms and the teams behind them.
+
+EXPERIENCE
+Senior Director, Data Platform & Science | Northwind Outfitters | Jan 2021 - Present
+- Lead 5 managers, 35 people; $7M budget
+- Databricks platform serving 600 internal users
+- Inventory allocation ML reduced stockouts 22%
+
+Manager, Data Engineering | Cobaltline | 2015-2020
+- Scaled team from 3 to 12
+
+Senior Data Analyst | Cobaltline | 2012-2015
+- SQL and Tableau reporting
+
+EDUCATION
+B.S. Industrial Engineering, University of Wisconsin, 2012

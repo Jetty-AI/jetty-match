@@ -1,0 +1,15 @@
+Software Engineer, New Grad (Junior)
+Company: Kestrel Ledger (fictional) | New York, NY | Level: Entry (L1)
+
+About the role
+Join a product team building our payments APIs. Designed for recent graduates.
+
+Required
+- Bachelor's degree in computer science or a related field (or equivalent practical experience), completed or completing by mid 2027
+- Zero to two years of professional experience (internships count)
+- Proficiency in at least one of Python, Java, Go, or TypeScript
+- Data structures, algorithms, and writing tested code
+
+Preferred
+- One or more software engineering internships
+- Exposure to SQL, REST APIs, Git and code review

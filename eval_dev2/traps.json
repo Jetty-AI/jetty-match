@@ -1,0 +1,58 @@
+{
+  "senior_backend_engineer": {
+    "e06": "Years trap: title and summary claim 10+ years of senior backend work but dated history shows about 3.5 years as an engineer after a 2022 bootcamp",
+    "e22": "Synonym fit: strong backend engineer who writes 'member of technical staff', 'event streaming', 'relational store', 'JVM services' instead of the posting's words",
+    "e46": "Seniority trap: too junior, about 1.5 years including internship, though uses the right stack",
+    "e70": "Keyword stuffer: skills list repeats every posting keyword but work history is IT help desk and WordPress sites",
+    "e72": "Wrong field, same title family: 'Senior Software Engineer' in embedded firmware (C on microcontrollers), no backend services"
+  },
+  "data_analyst_i": {
+    "e04": "Wrong field, same title: 'Data Center Analyst' is facilities and hardware capacity work, not analytics",
+    "e20": "Keyword stuffer: lists SQL, Tableau, Python, A/B testing but all jobs are barista and retail with no data work",
+    "e23": "Synonym fit: 'BI associate' who writes 'queries in BigQuery' and 'Looker Studio reports' rather than SQL/dashboards",
+    "e40": "Seniority trap: too senior, 9 years and a senior data science/ML role applying to an entry-level analyst posting",
+    "e63": "Years trap: summary claims 3 years of analytics experience; only the current Data Analyst role (since Sep 2026, about 2 months) is analytics"
+  },
+  "product_manager": {
+    "e05": "Years trap: titled Senior PM and claims 6 years of product leadership; dates show PM work only since early 2024 (about 2.8 years), earlier roles in marketing coordination",
+    "e07": "Synonym fit: 'Product Owner' who describes discovery as 'customer conversations', roadmap as 'outcome plan', in B2B payments",
+    "e09": "Seniority trap: too senior, Director of Product with 12+ years managing PM teams, for a PM II role",
+    "e37": "Keyword stuffer: summary and skills repeat roadmap, discovery, B2B SaaS terms; actual work is tier-1 customer support",
+    "e78": "Wrong field, same title: 'Product Manager' for a consumer packaged food line (merchandising, packaging, suppliers), not software"
+  },
+  "product_designer": {
+    "e10": "Keyword stuffer: Figma, design systems, WCAG listed but the work is project coordination at a construction firm",
+    "e13": "Years trap: claims 7+ years in UX; dates show UX roles only since 2023 (about 3 years), prior work as retail visual merchandiser",
+    "e26": "Seniority trap: too junior, about 1 year of design experience against a four-year minimum",
+    "e27": "Synonym fit: 'Interaction Designer' using 'wireframes', 'usability studies', 'component library', 'clickable mockups' instead of product design and Figma prototyping wording",
+    "e68": "Wrong field, same title: 'Product Designer' for physical furniture and housewares (CAD, prototyping in foam and wood)"
+  },
+  "account_executive_mm": {
+    "e02": "Seniority trap: too senior, VP of Sales with 15+ years running sales organizations",
+    "e14": "Keyword stuffer: quota, MEDDIC, Salesforce, full-cycle listed, but experience is front desk reception and office administration",
+    "e25": "Synonym fit: 'Client Partner, New Business' who says 'annual target', 'new logo acquisition', 'deal desk' instead of quota-carrying AE wording",
+    "e30": "Years trap: summary claims 7 years of closing since 2018; dates show SDR roles until 2025 and closing only since mid-2025 (about 1.5 years)",
+    "e73": "Wrong field, same title: 'Account Executive' at an advertising agency is client service and campaign management, not quota-carrying new business sales"
+  },
+  "fulfillment_operations_manager": {
+    "e32": "Keyword stuffer: WMS, lean, Six Sigma, OSHA, UPH listed; experience is residential real estate sales",
+    "e43": "Years trap: summary claims 12 years of warehouse management; dates show warehouse roles from 2019 and manager title only since 2023, earlier retail",
+    "e53": "Seniority trap: too junior, warehouse associate and team lead with about 3 years and no supervisor management",
+    "e62": "Synonym fit: 'Area Manager / Site Lead' who writes 'inbound and outbound', 'productivity rates', 'leading shift leads' rather than WMS and supervisor management wording",
+    "e74": "Wrong field, same title: 'Operations Manager' in software business operations (revenue ops, planning), not warehouse operations"
+  },
+  "senior_fpa_analyst": {
+    "e01": "Years trap: titled Senior FP&A Analyst and claims 8 years in corporate finance; dates show finance roles only since 2023 (about 3.5 years), earlier hotel management",
+    "e11": "Keyword stuffer: Anaplan, Adaptive, three-statement modeling, NetSuite listed; work is executive assistant scheduling and travel",
+    "e41": "Seniority trap: too senior, CFO / VP Finance with 18+ years",
+    "e79": "Wrong field, similar title: 'Senior Financial Advisor' is retail wealth management (client portfolios, sales), not corporate FP&A",
+    "e80": "Synonym fit: 'Business Finance Partner' using 'annual operating plan', 'rolling outlook', 'bridge analysis', 'P&L partnering' instead of FP&A wording"
+  },
+  "lead_people_partner": {
+    "e15": "Keyword stuffer: ER, org design, SHRM-SCP terms listed; work history is event planning",
+    "e17": "Synonym fit: 'Senior People and Culture Advisor' who writes 'manager coaching', 'workplace concerns', 'restructures', 'talent reviews' rather than HRBP, ER and org design wording",
+    "e33": "Wrong field, same title family: 'Business Partner, Channel Sales' is partner/reseller sales, not HR business partnering",
+    "e38": "Seniority trap: too junior, HR coordinator with about 2 years",
+    "e58": "Years trap: summary claims 15 years of HR leadership; dates show HR roles from 2020 (about 6 years) after a teaching career"
+  }
+}

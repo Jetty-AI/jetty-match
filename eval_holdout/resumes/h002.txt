@@ -1,0 +1,13 @@
+Mateo Quillfeather
+Denver, CO | mateo@example.com
+
+Employment
+Reporting Associate, Granary Lane Markets  (August 2024 to now)
+- Write Postgres queries to feed daily store KPIs; maintain 12 recurring reports
+- Built self-serve dashboards in our BI platform; reduced ad hoc requests 30%
+- Spreadsheet models with lookups for promo planning
+
+Training
+BS Statistics 2024
+
+SYNTHETIC SAMPLE. Fictional person and companies.

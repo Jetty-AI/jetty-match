@@ -1,0 +1,16 @@
+Monique Baptiste
+Data Analyst
+Salt Lake City, UT
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Glenrock Apparel - Data Analyst
+Jan 2023 - Present
+- SQL and Tableau reporting for marketing and inventory.
+- Automated weekly KPI deck using Python.
+
+Glenrock Apparel - Marketing Coordinator
+2021 - 2022
+
+EDUCATION
+B.S. Marketing, University of Utah, 2021

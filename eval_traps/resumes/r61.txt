@@ -1,0 +1,17 @@
+Nadia Haddad
+Senior Applied Scientist, Search Relevance
+Seattle, WA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Cascadia Retail Cloud - Senior Applied Scientist
+May 2018 - Present
+- Lead scientist for query understanding and relevance; built neural rankers deployed to 100% of search traffic.
+- Owned offline/online evaluation and launch decisions; led a 12-person virtual team.
+
+Lindenwood Search - Software Development Engineer
+Jul 2013 - Apr 2018
+- Built the indexing and retrieval service; added first learned ranking model.
+
+EDUCATION
+M.S. Computer Science, University of Michigan, 2013

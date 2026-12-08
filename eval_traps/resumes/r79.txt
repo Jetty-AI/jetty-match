@@ -1,0 +1,17 @@
+Samuel Achterberg
+Software Engineer II
+Columbus, OH
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Redwillow Fintech - Software Engineer II
+Jan 2024 - Present
+- Build Go services for card authorization on PostgreSQL; deployed on Kubernetes.
+- Implemented idempotency keys across the payments API.
+
+Redwillow Fintech - Software Engineer
+Jul 2022 - Dec 2023
+- Python microservices and internal tooling.
+
+EDUCATION
+B.S. Computer Science, Ohio State University, 2022

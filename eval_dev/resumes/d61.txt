@@ -1,0 +1,19 @@
+Aleksander Pike
+Software Developer
+Charlotte, NC
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Full-stack minded engineer skilled in React, TypeScript, Next.js, accessibility, Core Web Vitals.
+
+EXPERIENCE
+Software Developer | Crestbank Operations | 2021-Present
+- Maintain Spring Batch jobs for nightly settlement
+- Tune Oracle SQL queries; reduced batch window by 2 hours
+- Write JUnit tests for COBOL replacement services
+
+EDUCATION
+B.S. Computer Science, UNC Charlotte, 2021
+
+SKILLS
+React, TypeScript, Next.js, Redux, CSS, WCAG, Jest, Cypress, Java, Spring, Oracle

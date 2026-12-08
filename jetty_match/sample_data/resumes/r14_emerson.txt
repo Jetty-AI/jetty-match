@@ -1,0 +1,17 @@
+Emerson Kai
+Data Scientist
+Remote
+
+SYNTHETIC SAMPLE RESUME. This person and these companies are fictional.
+
+Summary: 3 years of experience. Churn and pricing models at a SaaS company.
+
+Experience
+Fictional Co R14, Data Scientist, Jan 2024 - Present
+- Churn and pricing models at a SaaS company. Day to day work used Python, Machine Learning.
+Example Corp, Data Scientist, Jan 2023 - Dec 2023
+- Delivered projects using SQL, Statistics, Tableau.
+
+Skills: Python, Machine Learning, SQL, Statistics, Tableau
+
+Education: Bachelor of Science, Fictional State University

@@ -1,0 +1,18 @@
+Brianna Lockhart
+Marketing Coordinator
+Queens, NY
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Tech-savvy coordinator skilled in Python, Java, React, algorithms and data structures.
+
+EXPERIENCE
+Marketing Coordinator | Bloom Cosmetics | 2024-Present
+- Scheduled Instagram posts
+- Coordinated influencer events
+
+EDUCATION
+B.A. Communications, Hofstra University, 2024
+
+SKILLS
+Python, Java, React, Go, Data Structures, Algorithms, SQL

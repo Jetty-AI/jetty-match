@@ -1,0 +1,19 @@
+Robert Kingsley
+Director of Analytics
+Denver, CO
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Pinemarch Retail Group - Director of Analytics
+Mar 2017 - Present
+- Lead 18 analysts and data engineers; own the analytics roadmap and BI platform.
+- Built the company's Tableau and SQL reporting stack from scratch.
+
+Pinemarch Retail Group - Senior Analytics Manager
+2012 - 2017
+
+Cobalt Insight Partners - Data Analyst
+2009 - 2012
+
+EDUCATION
+M.S. Statistics, Colorado State University, 2009

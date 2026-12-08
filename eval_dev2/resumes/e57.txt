@@ -1,0 +1,27 @@
+Marcus Oyelaran
+Senior Software Engineer
+Denver, CO | marcus.oyelaran@mailbox.example
+
+SUMMARY
+Backend engineer focused on high-volume transaction systems. I like boring, reliable services.
+
+EXPERIENCE
+Brightledger Payments, Senior Software Engineer
+Mar 2021 - Present
+- Built the settlement service in Go processing 4M ledger entries/day on PostgreSQL; cut nightly batch time from 3h to 25 min
+- Designed Kafka-based event pipeline for payout status, replacing cron polling; reduced late-payout tickets 60%
+- Primary on-call for 3 services; wrote the incident runbook adopted team-wide
+- Mentored 3 engineers through promotion to mid-level
+
+Corvane Software, Software Engineer
+June 2016 - February 2021
+- Wrote Java (Spring Boot) order APIs serving 2k rps; tuned Postgres indexes and partitioning
+- Migrated services from VMs to Kubernetes with the platform team
+
+EDUCATION
+B.S. Computer Science, Colorado Plains University, 2016
+
+SKILLS
+Go, Java, PostgreSQL, Kafka, Kubernetes, gRPC, Terraform
+
+SYNTHETIC SAMPLE. Fictional person and companies.

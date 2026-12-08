@@ -1,0 +1,17 @@
+Rajesh Venkataraman
+Senior Software Engineer
+San Jose, CA
+
+Experience
+Voltaris Motor Controls - Senior Software Engineer (Apr 2018 - Present)
+  * Firmware in C for motor controller MCUs (ARM Cortex-M4), RTOS task scheduling
+  * Wrote CAN bus drivers and bootloader with secure firmware update
+  * Mentored 2 junior firmware engineers
+Ostrander Instruments - Embedded Software Engineer (Jul 2012 - Mar 2018)
+  * Signal processing routines for handheld test meters
+
+Education
+BE Electronics and Communication, 2012
+MS Electrical Engineering, Pacific Crest University, 2014 (part-time)
+
+SYNTHETIC SAMPLE. Fictional person and companies.

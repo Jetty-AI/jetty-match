@@ -1,0 +1,16 @@
+Tomasz Ferreira
+Site Reliability Engineer / Backend
+Remote (Salt Lake City, UT)
+
+EXPERIENCE
+Arcwell Cloud | Senior Site Reliability Engineer | 2020 - Present
+- Wrote Go control-plane services managing 3,000 Kubernetes nodes
+- Ran Kafka clusters (40 brokers) and built tooling for partition rebalancing
+- Led incident response program; MTTR down from 70 to 22 minutes
+Redcrest Media | Systems Engineer | 2016 - 2020
+- Postgres administration and failover automation, Bash and Python tooling
+
+EDUCATION
+B.S. Information Systems, Granite Valley University
+
+SYNTHETIC SAMPLE. Fictional person and companies.

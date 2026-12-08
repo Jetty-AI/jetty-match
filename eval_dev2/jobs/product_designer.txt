@@ -1,0 +1,19 @@
+Product Designer
+Department: Design
+Level: Mid-level
+Location: Remote (US and Canada)
+
+About the role
+Design end-to-end experiences for our web application used by operations teams. You will partner closely with product managers and engineers from discovery through launch.
+
+Required
+- At least four years designing digital products (web or mobile applications)
+- Strong interaction design and prototyping skills in Figma
+- Experience planning and running user research and usability testing
+- Experience contributing to or working within a design system
+- A portfolio showing shipped work and your process
+
+Preferred
+- B2B or complex workflow software
+- Accessibility (WCAG) knowledge
+- Comfort with basic front-end concepts

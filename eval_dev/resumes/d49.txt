@@ -1,0 +1,22 @@
+Gustavo Lindqvist
+Director, Data Engineering & Analytics
+Milwaukee, WI
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Fifteen years building data platforms and teams.
+
+EXPERIENCE
+Director, Data Engineering & Analytics | Brightmarket Apparel | Mar 2018 - Present
+- Lead 3 managers and 22 engineers/analysts; hired 17
+- Built BigQuery lakehouse with Airflow; 99.5% pipeline SLA
+- Customer lifetime value model drove $30M marketing reallocation
+
+Data Engineering Manager | Tessellate Media | 2014-2018
+- Managed 7 engineers; Hadoop to Redshift migration
+
+Data Engineer | Tessellate Media | 2011-2014
+- ETL pipelines in Python
+
+EDUCATION
+B.S. Computer Science, Marquette University, 2011

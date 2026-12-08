@@ -1,0 +1,18 @@
+Senior Site Reliability Engineer (DevOps)
+Company: Halvard Logistics Cloud (fictional) | Remote, US | Level: Senior (IC4)
+
+About the role
+You will own the reliability of our Kubernetes-based shipping platform: infrastructure as code, observability, incident response and capacity planning.
+
+Required
+- 6+ years in infrastructure, DevOps, SRE or production engineering roles
+- Deep hands-on experience running Kubernetes in production on AWS or GCP
+- Infrastructure as code with Terraform (or Pulumi/CloudFormation)
+- Building CI/CD pipelines and observability (Prometheus, Grafana, Datadog or similar)
+- Participating in and leading on-call and incident response, writing postmortems
+- Scripting or programming in Go or Python
+
+Preferred
+- Defining SLOs and error budgets
+- Cost optimization at scale; multi-region architecture
+- Mentoring other engineers

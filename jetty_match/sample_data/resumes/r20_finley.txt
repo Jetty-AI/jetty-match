@@ -1,0 +1,17 @@
+Finley Grant
+Senior Data Scientist
+Remote
+
+SYNTHETIC SAMPLE RESUME. This person and these companies are fictional.
+
+Summary: 9 years of experience. Statistics and experimentation lead at a fintech lending company. Some healthcare consulting.
+
+Experience
+Fictional Co R20, Senior Data Scientist, Jan 2021 - Present
+- Statistics and experimentation lead at a fintech lending company. Some healthcare consulting. Day to day work used Python, Statistics, Machine Learning.
+Example Corp, Data Scientist, Jan 2017 - Dec 2020
+- Delivered projects using SQL, A/B Testing, Spark.
+
+Skills: Python, Statistics, Machine Learning, SQL, A/B Testing, Spark
+
+Education: Bachelor of Science, Fictional State University

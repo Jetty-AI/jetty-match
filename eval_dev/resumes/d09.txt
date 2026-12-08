@@ -1,0 +1,21 @@
+Werner Castellanos
+Principal Frontend Architect
+Seattle, WA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Frontend architect setting direction for 80 engineers.
+
+EXPERIENCE
+Principal Frontend Architect | Glasshouse Commerce | 2019-Present
+- Set micro-frontend architecture across 12 teams
+- Chair of web platform architecture review
+
+Staff Engineer | Glasshouse Commerce | 2014-2019
+- Led React migration from Backbone
+
+Web Developer | Pixelmint | 2010-2014
+- jQuery and PHP sites
+
+EDUCATION
+B.S. Computer Science, University of Washington, 2010

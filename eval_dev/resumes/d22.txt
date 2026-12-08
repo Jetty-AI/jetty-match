@@ -1,0 +1,19 @@
+Brett Saltonstall
+Senior DevOps Engineer
+Phoenix, AZ
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Senior DevOps engineer with 10+ years of experience architecting cloud infrastructure.
+
+EXPERIENCE
+Senior DevOps Engineer | Sandglass Fintech | Aug 2023 - Present
+- Maintain Terraform for AWS accounts
+- Built GitHub Actions pipelines
+- Kubernetes deployments with Helm
+
+DevOps Intern | Sandglass Fintech | May 2022 - Aug 2022
+- Wrote Bash scripts for log rotation
+
+EDUCATION
+B.S. Computer Science, Arizona State University, 2023

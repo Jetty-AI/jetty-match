@@ -1,0 +1,20 @@
+{
+  "j1_senior_backend_fintech": [
+    "r01",
+    "r02",
+    "r03",
+    "r05"
+  ],
+  "j2_senior_pm_fintech_ai": [
+    "r07",
+    "r09",
+    "r10",
+    "r12"
+  ],
+  "j3_data_scientist_health": [
+    "r13",
+    "r15",
+    "r20",
+    "r14"
+  ]
+}

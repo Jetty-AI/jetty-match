@@ -1,0 +1,17 @@
+Sam Ellis
+Product Manager
+Remote
+
+SYNTHETIC SAMPLE RESUME. This person and these companies are fictional.
+
+Summary: 4 years of experience. PM for a B2B SaaS subscription billing product.
+
+Experience
+Fictional Co R08, Product Manager, Jan 2024 - Present
+- PM for a B2B SaaS subscription billing product. Day to day work used Product Management, Jira.
+Example Corp, Product Manager, Jan 2022 - Dec 2023
+- Delivered projects using Agile, SQL, User Research.
+
+Skills: Product Management, Jira, Agile, SQL, User Research
+
+Education: Bachelor of Science, Fictional State University

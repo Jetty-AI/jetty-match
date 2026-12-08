@@ -1,0 +1,18 @@
+Priya Anandakrishnan
+Remote | priya@example.com
+
+Work History
+Sablewood Health
+Backend Lead | 01/2022 - present
+* Lead 4 engineers building appointment and billing APIs in Python (FastAPI) on PostgreSQL
+* Designed outbox pattern for reliable event publishing; zero lost messages in 18 months
+
+Juniper Row Software
+Backend Engineer | 07/2018 - 12/2021
+* Built multi-tenant REST services; added caching and rate limiting
+* Wrote infra as code for staging and prod environments
+
+Skills
+Python, FastAPI, SQL, Postgres, message queues, IaC
+
+SYNTHETIC SAMPLE. Fictional person and companies.

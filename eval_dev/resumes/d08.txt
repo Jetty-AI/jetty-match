@@ -1,0 +1,19 @@
+Elena Barros
+Frontend Developer
+San Antonio, TX
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Frontend developer, accessibility nerd.
+
+EXPERIENCE
+Frontend Developer | Clearwell Telehealth | May 2022 - Present
+- Built React/TypeScript appointment booking flow; conversions up 14%
+- Screen-reader testing with NVDA and VoiceOver on every release
+- Cypress end-to-end suite running in CI
+
+Junior Web Developer | Saguaro Digital | Jan 2021 - Apr 2022
+- Responsive marketing sites; vanilla JS and SCSS
+
+EDUCATION
+B.A. Interactive Media, Texas State University, 2020

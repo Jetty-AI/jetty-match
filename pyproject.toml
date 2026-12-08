@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jetty-match"
+version = "0.3.0"
+description = "Open-source job matching engine: rank resumes against a job, explain why, search the pool."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+dependencies = ["fastapi>=0.110", "uvicorn>=0.27", "python-multipart", "pypdf>=4", "python-docx>=1.1"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+embeddings = ["sentence-transformers>=2.7"]
+dev = ["pytest>=8", "httpx", "ruff", "pytest-cov", "mypy"]
+
+[project.scripts]
+jetty-match = "jetty_match.cli:main"
+
+[tool.setuptools]
+packages = ["jetty_match", "jetty_match.connectors"]
+
+[tool.setuptools.package-data]
+jetty_match = ["web/*.html", "sample_data/*.json", "sample_data/jobs/*.txt", "sample_data/resumes/*.txt"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+# Bug-catching rules. Style upgrades (UP) are left out: FastAPI models need Optional[...] on Python 3.9.
+select = ["E", "F", "W", "B"]
+ignore = ["E501", "B008"]  # long lines; FastAPI's File(...) defaults are intended

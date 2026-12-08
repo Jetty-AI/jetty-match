@@ -1,0 +1,18 @@
+Jake Thornhill
+Tech Lead
+Atlanta, GA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Engineering leader skilled in people management, hiring, coaching, performance reviews, OKRs, platform engineering, CI/CD, Kubernetes, cloud infrastructure and incident management.
+
+EXPERIENCE
+Fizzbolt Apps - Tech Lead
+Jan 2026 - Present
+- Lead a squad of 3 engineers on the checkout feature.
+
+Fizzbolt Apps - Software Engineer
+Jun 2023 - Dec 2025
+
+EDUCATION
+B.S. Computer Science, Kennesaw State University, 2023

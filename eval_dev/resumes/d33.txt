@@ -1,0 +1,21 @@
+Lorraine Desjardins
+VP of Infrastructure
+San Francisco, CA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Executive leading global infrastructure organizations of 100+.
+
+EXPERIENCE
+VP of Infrastructure | Atlas Freight Networks | 2018-Present
+- Lead 120-person org (SRE, network, IT, security ops); $60M budget
+- Board-level reporting on uptime and cloud strategy
+
+Director, Infrastructure | Atlas Freight Networks | 2012-2018
+- Managed 6 managers; vendor negotiations
+
+Systems Engineer | Pinecrest Hosting | 2004-2012
+- Ran Linux and VMware estate
+
+EDUCATION
+M.B.A., UC Berkeley Haas, 2012; B.S. Computer Science, UC Davis, 2004

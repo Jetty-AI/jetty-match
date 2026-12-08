@@ -1,0 +1,18 @@
+Ryan Delgado
+Data Scientist
+Remote
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Healthcare data scientist: claims, EHR, FHIR, HL7, HIPAA, PHI, causal inference, propensity score matching, difference-in-differences, synthetic control, readmission models, Python, R, SQL.
+
+EXPERIENCE
+Mediquill Startup - Junior Data Scientist
+Aug 2025 - Present
+- Cleaned survey data and made charts for investor updates.
+
+EDUCATION
+B.S. Biology, UMass Amherst, 2025
+
+SKILLS
+Python, R, SQL, claims data, EHR, FHIR, HL7, HIPAA, causal inference, propensity matching, diff-in-diff, IV, synthetic control

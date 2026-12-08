@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.env
+*.db
+*_tokens.json
+
+# Real candidate data never goes in git
+real_data/
+build/
+dist/
+.coverage

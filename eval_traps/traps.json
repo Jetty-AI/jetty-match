@@ -1,0 +1,70 @@
+{
+  "eng_manager": {
+    "r03": "keyword stuffer: ~3.4 yrs total, tech lead of 3 for under a year, lists people-management terms",
+    "r10": "wrong field: IT help desk manager",
+    "r23": "seniority trap: VP Eng with 140 people applying to first/second-line EM",
+    "r25": "wrong field: agile coach / scrum master, no direct reports",
+    "r36": "wrong field: 'Engineering Manager' at a paper mill (process engineers)",
+    "r73": "years trap: 10 yrs engineering but EM only since Feb 2025 (~1.8 yrs, needs 3)",
+    "r80": "synonym fit: 'Head of Platform', 'line management', 'people leadership', 'Team Lead'"
+  },
+  "enterprise_ae": {
+    "r04": "synonym fit: 'Strategic Account Director', 'new logo hunting', 'annual number'",
+    "r16": "adjacent field: enterprise capital equipment (hardware) sales, not software",
+    "r24": "wrong field: Account Executive selling TV/radio advertising",
+    "r40": "keyword stuffer: SDR ~1.4 yrs, summary lists methodologies and 'six-figure deals'",
+    "r53": "wrong field: Account Executive at a personal-lines insurance brokerage",
+    "r58": "years trap: 'six years in SaaS sales' but ~5.4 yrs total, only ~3.7 as AE, all mid-market",
+    "r62": "seniority trap: CRO leading 220 people"
+  },
+  "jr_data_analyst": {
+    "r26": "synonym fit: 'Reporting Analyst', 'Postgres queries', Power BI instead of Tableau",
+    "r50": "career changer: nurse turned clinical data analyst, ~1.6 yrs analytics",
+    "r60": "seniority trap: Director of Analytics with 17 yrs for a junior role",
+    "r69": "seniority trap: Senior Data Scientist, 8 yrs, overqualified",
+    "r72": "wrong field: 'Data Analyst' title in a chemistry lab doing sample logging",
+    "r77": "keyword stuffer: bootcamp only, retail job, skills list includes Spark/Hadoop/TensorFlow"
+  },
+  "product_designer": {
+    "r11": "adjacent field: brand/graphic designer, marketing not product",
+    "r22": "synonym fit: 'UX/UI Designer', 'interaction design', 'usability testing'",
+    "r32": "wrong field: industrial 'Product Designer' for furniture (CAD), lists Figma/user research",
+    "r42": "seniority trap: VP of Design leading 45",
+    "r49": "keyword stuffer: 6-month intern with a huge design skills list",
+    "r70": "years trap: summary says 3 yrs, dates give ~1.5 yrs professional plus intern/personal projects"
+  },
+  "sr_backend_eng": {
+    "r09": "years trap: 'Senior' title but dates give ~3 yrs engineering after a bootcamp",
+    "r20": "synonym fit: Kotlin/Java and OpenShift rather than Go and plain Kubernetes; job accepts Java",
+    "r23": "seniority trap: VP Eng managing 140, last hands-on coding 2013",
+    "r30": "years trap (positive): plain 'Backend Developer' contract title, date ranges sum to 11 yrs",
+    "r43": "wrong field: QA automation; Kubernetes/Postgres only for test environments",
+    "r56": "keyword stuffer: ~1.3 yrs experience, skills list repeats every job keyword",
+    "r68": "synonym fit: 'Golang', 'K8s', 'container orchestration', 'Postgres', title Platform Engineer"
+  },
+  "sr_ds_healthcare": {
+    "r39": "seniority trap: right field and methods, only ~2.4 yrs",
+    "r48": "synonym fit: biostatistician / health outcomes researcher, 'real-world evidence'",
+    "r51": "years trap: 'Senior' title but ~3.5 yrs total from date ranges",
+    "r52": "synonym fit: epidemiologist, Medicaid claims, regression discontinuity",
+    "r66": "wrong field: 'Senior Data Scientist' doing marketing dashboards; skills list claims causal/healthcare",
+    "r67": "keyword stuffer: ~1.3 yrs, summary lists every healthcare and causal term"
+  },
+  "sr_pm_fintech": {
+    "r15": "keyword stuffer: APM with ~1.5 yrs, summary lists every fintech term in the job",
+    "r33": "wrong field: Product Manager for physical consumer goods (shampoo), says 'roadmap ownership'",
+    "r37": "wrong field: 'PM' = project manager (PMP) at a bank",
+    "r38": "years trap: claims 'seven years of fintech' but only ~4 yrs as PM, rest is support",
+    "r41": "seniority trap: CPO / exec for 8+ yrs applying to senior IC PM",
+    "r57": "synonym fit: 'Product Owner', 'Group Product Lead', 'roadmapping', lending/disbursement"
+  },
+  "staff_ml_eng": {
+    "r01": "keyword stuffer: ~1.7 yrs, lists every ML infra keyword, only a RAG prototype",
+    "r14": "seniority trap: ~2.4 yrs ML engineer after MS",
+    "r35": "wrong field: product analytics data scientist (A/B readouts, dashboards), not ML engineering",
+    "r45": "synonym fit: 'Principal Engineer, Recommendations', 'personalization', 'model serving'",
+    "r47": "years trap: 'Staff ML Engineer' title at a 9-person startup, ~4 yrs total",
+    "r61": "synonym fit: 'Applied Scientist, Search Relevance', 'neural rankers', no 'ML Engineer' title",
+    "r71": "academic: strong ML research, no production systems"
+  }
+}

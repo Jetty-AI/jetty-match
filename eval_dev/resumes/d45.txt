@@ -1,0 +1,19 @@
+Jonah Whitlock
+Front-End Engineer
+Portland, ME
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Agency front-end engineer shipping for many clients.
+
+EXPERIENCE
+Front-End Engineer | Northpaw Studio | 2022-Present
+- Lead front end on 6 client builds in React and TypeScript; one in Vue 3
+- Built shared component library with Storybook used across projects
+- Accessibility audits to AA for a state health portal
+
+Web Developer | Northpaw Studio | Aug 2020 to Dec 2021
+- WordPress themes, then React SPAs; REST API integrations
+
+EDUCATION
+B.S. Computer Science, University of Southern Maine, 2020

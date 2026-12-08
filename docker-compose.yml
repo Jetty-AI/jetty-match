@@ -1,0 +1,8 @@
+services:
+  jetty-match:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+    cpus: "2"

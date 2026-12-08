@@ -1,0 +1,24 @@
+Senior Backend Engineer
+Department: Engineering, Payments Platform
+Level: Senior (IC5)
+Location: Denver, CO or remote (US)
+
+About the role
+We are looking for a senior engineer to own core services on our payments platform. You will design, build and operate high-throughput services that move money for thousands of business customers.
+
+What you'll do
+- Design and ship backend services and APIs in Go or Java
+- Own reliability of event-driven pipelines and participate in the on-call rotation
+- Lead technical design reviews and mentor mid-level engineers
+
+Required
+- 6+ years of professional experience building production backend services
+- Strong proficiency in Go or Java
+- Hands-on experience with distributed systems and message brokers (Kafka or similar)
+- Deep experience with relational databases, ideally PostgreSQL (schema design, query tuning)
+- Experience owning services in production, including incident response
+
+Preferred
+- Kubernetes and cloud infrastructure experience
+- Payments, ledgers, or other financial systems
+- Track record of mentoring engineers

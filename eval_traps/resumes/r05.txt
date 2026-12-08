@@ -1,0 +1,21 @@
+Arjun Desai
+Senior Product Manager
+Remote (Austin, TX)
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Lattice Rail Payments - Senior Product Manager
+Jan 2021 - Present
+- Lead PM for payout APIs (ACH, wires, push-to-debit) used by 1,200 platforms.
+- Set and defend the yearly product plan; reduced payout failures by 38%.
+
+Lattice Rail Payments - Product Manager
+Mar 2018 - Dec 2020
+- Moved from engineering into product; owned the developer dashboard and webhooks.
+
+Lattice Rail Payments - Software Engineer
+Jul 2014 - Feb 2018
+- Built payment processing services in Java.
+
+EDUCATION
+B.S. Computer Science, Georgia Tech, 2014

@@ -1,0 +1,18 @@
+Corbin Avery
+Senior Frontend Engineer
+Denver, CO
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Senior frontend engineer with 5 years building React applications.
+
+EXPERIENCE
+Senior Frontend Engineer | Snowline Apps | Jan 2025 - Present
+- Build React + TypeScript dashboards
+- Wrote Jest tests
+
+Student | Front Range Code Bootcamp | Jun 2024 to Dec 2024
+- Capstone React project
+
+EDUCATION
+B.A. Economics, University of Denver, 2019

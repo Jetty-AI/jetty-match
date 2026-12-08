@@ -1,0 +1,22 @@
+Anika Sundberg
+Staff Machine Learning Engineer
+San Francisco, CA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Flickerline Video - Staff Machine Learning Engineer
+Feb 2020 - Present
+- Tech lead for home feed ranking; two-tower retrieval plus multi-task ranker in PyTorch.
+- Cut serving p99 from 80ms to 35ms by moving to GPU batching and feature caching.
+- Lead a 4-team initiative on a shared feature store; mentor 6 senior engineers.
+
+Rookwood Search - Senior Software Engineer, ML
+Jun 2014 - Jan 2020
+- Built learning-to-rank models for product search; owned the online A/B framework for ranking.
+
+Rookwood Search - Software Engineer
+Jul 2012 - May 2014
+- Backend services in Java and C++.
+
+EDUCATION
+M.S. Computer Science, Carnegie Mellon University, 2012

@@ -1,0 +1,20 @@
+Senior Backend Engineer
+Company: Larkspur Ledger Systems (fictional), fintech payments platform
+Level: Senior (IC4)
+Location: Hybrid
+
+About the role
+You will design and run the services that move money for 3 million users. You will own APIs, data models and reliability for high-throughput payment flows.
+
+Required
+- 6+ years of professional backend software development
+- Strong production experience in Python or Go
+- Designing and operating distributed systems (queues, caching, idempotency, retries)
+- Relational database design and tuning (PostgreSQL or similar)
+- Running services on a public cloud with infrastructure as code
+- Track record of technical design docs and code review
+
+Preferred
+- Event streaming (Kafka or similar), container orchestration (Kubernetes)
+- Payments, ledgers or other financial systems
+- Mentoring mid-level engineers

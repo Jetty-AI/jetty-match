@@ -1,0 +1,20 @@
+Priya Ramanathan
+Member of Technical Staff
+Raleigh, NC
+
+Experience
+
+Halcyon Clearing Systems - Member of Technical Staff (2019 - present)
+* Own the JVM services behind interbank transfer routing; Java 17, ~30k messages/sec on an Apache Pulsar event streaming bus
+* Redesigned the double-entry ledger schema on our relational store (Postgres 14), eliminating reconciliation drift
+* Rotate as incident commander; led postmortems for 2 sev-1 outages
+* Coach two newer team members on design docs and code review
+
+Tessellate Labs - Server-Side Developer (Aug 2014 - Dec 2018)
+* Built REST and gRPC services in Java for a logistics marketplace
+* Wrote the idempotent retry layer for outbound webhooks
+
+Education
+MS, Computer Engineering, Eastbridge Institute of Technology (2014)
+
+SYNTHETIC SAMPLE. Fictional person and companies.

@@ -1,0 +1,19 @@
+Frontend Engineer (Mid-Level)
+Company: Petalwise Health (fictional) | Austin, TX or hybrid | Level: Engineer II
+
+About the role
+Build patient-facing web experiences used by two million people a month.
+
+Required
+- Three to five years of professional frontend development
+- Strong React and TypeScript shipped in production
+- Solid HTML/CSS, responsive layout, and web accessibility (WCAG 2.1 AA)
+- Writing unit and integration tests (Jest, React Testing Library, Cypress or Playwright)
+- Working with REST or GraphQL APIs
+
+Preferred
+- Next.js or server-side rendering
+- Contributing to a component library or design system
+- Web performance work (Core Web Vitals)
+
+Note: this is not a senior or staff role; we are looking for a strong mid-level engineer.

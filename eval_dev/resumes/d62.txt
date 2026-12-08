@@ -1,0 +1,23 @@
+Dmitri Calloway
+Platform Engineering Lead
+Austin, TX
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Platform and DevOps lead, hands-on, twelve years in infrastructure.
+
+EXPERIENCE
+Platform Engineering Lead | Grainfield Insurance Tech | Jul 2019 - Present
+- Lead 5 engineers while still shipping: Kubernetes platform on AWS, Terraform, ArgoCD
+- Defined SLOs for claims APIs; on-call escalation point; wrote incident management playbook
+- Mentored 4 engineers to senior
+
+DevOps Engineer | Brasswork Games | 2014-2019
+- Built Jenkins to GitLab CI migration; containerized 25 game services
+- Set up ELK and Prometheus alerting
+
+EDUCATION
+B.S. Computer Science, Texas State University, 2014
+
+SKILLS
+AWS, EKS, Terraform, Helm, Go, Python, Bash

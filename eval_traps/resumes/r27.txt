@@ -1,0 +1,16 @@
+Benjamin Adler
+Senior Engineering Manager
+Nashville, TN
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Halcyon Logistics - Senior Engineering Manager
+2019 - Present
+- Lead two teams (14 engineers, 2 tech leads) owning shared backend services.
+- Introduced SLOs and incident reviews; reduced Sev1s by 60%.
+
+Halcyon Logistics - Software Engineer to Tech Lead
+2013 - 2019
+
+EDUCATION
+B.S. Computer Engineering, Vanderbilt University, 2013

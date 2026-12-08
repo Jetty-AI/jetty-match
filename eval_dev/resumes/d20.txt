@@ -1,0 +1,19 @@
+Nkem Fairbairn
+Senior Software Engineer, Backend
+Chicago, IL
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Backend engineer who drifted toward infrastructure.
+
+EXPERIENCE
+Senior Software Engineer, Backend | Ploughshare Analytics | Feb 2019 - Present
+- Led migration of 30 Java services onto Kubernetes; wrote Helm charts
+- Primary on-call for data APIs; drove SLO adoption for my team
+- Built CI pipeline in CircleCI
+
+Software Engineer | Ferrous Labs | 2017-2019
+- Java Spring services; PostgreSQL
+
+EDUCATION
+B.S. Computer Science, University of Illinois Chicago, 2017

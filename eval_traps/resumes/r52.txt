@@ -1,0 +1,16 @@
+Dr. Priyanka Mehta
+Epidemiologist
+Atlanta, GA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Southeastern Public Health Institute - Senior Epidemiologist
+2018 - Present
+- Lead observational studies of chronic disease interventions using Medicaid claims and registry data.
+- Methods: matching, regression discontinuity, interrupted time series; analyses in R and SQL.
+
+State Department of Health - Epidemiologist
+2014 - 2018
+
+EDUCATION
+Ph.D. Epidemiology, Emory University, 2014

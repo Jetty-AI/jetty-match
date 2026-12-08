@@ -1,0 +1,17 @@
+Lin Zhao
+M.S. Applied Statistics Candidate
+Chicago, IL
+
+EDUCATION
+M.S. Applied Statistics, Great Lakes University, expected Dec 2026
+B.S. Psychology, Great Lakes University, 2024
+
+EXPERIENCE
+Great Lakes University Behavioral Lab | Research Assistant | Sep 2024 - Present
+- Ran mixed-effects models in R on 4 years of survey data; co-author on one paper
+Harborview Credit Union | Data Analytics Intern | Jun 2025 - Aug 2025
+- Wrote SQL queries for member churn analysis; presented a Tableau story to the VP of Member Services
+
+SKILLS: R, SQL, Tableau, Python, Excel
+
+SYNTHETIC SAMPLE. Fictional person and companies.

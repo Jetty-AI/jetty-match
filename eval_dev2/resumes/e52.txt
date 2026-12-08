@@ -1,0 +1,18 @@
+Sofia Alvarez
+Data Analyst
+Chicago, IL
+
+EXPERIENCE
+Wickerline Home Goods, Data Analyst, June 2025 to present
+- Write SQL in Snowflake for weekly marketing performance reporting
+- Built 6 Looker dashboards for the CRM team; adopted as the source of truth for email metrics
+- Analyzed a subject-line test with a two-proportion z-test and presented results to the CMO
+Wickerline Home Goods, Analytics Intern, Summer 2024
+- Cleaned customer survey data in Python (pandas), built pivot-table summaries
+
+EDUCATION
+B.A. Economics, minor Statistics, Midlake University, May 2025
+
+SKILLS: SQL, Looker, Excel, Python, Google Sheets
+
+SYNTHETIC SAMPLE. Fictional person and companies.

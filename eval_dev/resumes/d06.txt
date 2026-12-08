@@ -1,0 +1,19 @@
+Hana Rostova
+DevOps Engineer
+Raleigh, NC
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+DevOps engineer with solid Kubernetes and Terraform work.
+
+EXPERIENCE
+DevOps Engineer | Cinderleaf Health | Jun 2021 - Present
+- Maintain AKS clusters and Terraform for 3 environments
+- Built Azure DevOps pipelines for 40 services
+- On-call member; wrote 6 postmortems
+
+IT Analyst | Cinderleaf Health | Aug 2020 - May 2021
+- Windows server administration
+
+EDUCATION
+B.S. Information Technology, NC State University, 2020

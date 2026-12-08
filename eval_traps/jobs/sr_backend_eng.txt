@@ -1,0 +1,26 @@
+Senior Backend Engineer
+Northwind Ledger Systems (fictional) - Remote (US) or Austin, TX
+
+About the role
+We are hiring a Senior Backend Engineer to join the team that runs our core transaction and account services. You will design, build and operate services that handle tens of thousands of requests per second, and you will help set technical direction for a group of six engineers.
+
+What you will do
+- Design and own backend services written mostly in Go, with some legacy Python.
+- Model data and tune queries in Postgres; plan schema migrations that run without downtime.
+- Deploy and run services on K8s (EKS), including autoscaling, rollouts and on-call.
+- Lead design reviews for distributed systems problems: idempotency, retries, queues, consistency.
+- Mentor mid-level engineers and raise the bar on testing and observability.
+
+Required
+- 5+ years of professional software engineering, mostly on server-side systems.
+- Production experience in Go or Python (we will consider strong Java/Kotlin engineers willing to learn Go).
+- Solid relational database skills; Postgres preferred.
+- Experience running containerized services on Kubernetes or a similar orchestrator.
+- Has operated services in production and carried a pager.
+
+Preferred
+- Event streaming (Kafka, Kinesis or similar).
+- Payments, ledgers or other correctness-critical domains.
+- Infrastructure as code (Terraform).
+
+This is a senior individual contributor role. It is not a people-management position.

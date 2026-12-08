@@ -1,0 +1,16 @@
+Lucas Moreau
+Staff ML Engineer
+New York, NY
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Pocketwren (startup, 9 people) - Staff ML Engineer
+Jan 2024 - Present
+- Built recommendation models in PyTorch for a podcast app with 30K users.
+
+Pocketwren - ML Engineer
+Oct 2022 - Dec 2023
+- First ML hire; built data pipelines and a baseline recommender.
+
+EDUCATION
+B.S. Data Science, NYU, 2022

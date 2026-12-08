@@ -1,0 +1,13 @@
+Eamon Gillespie
+Denver, CO | eamon@example.com
+
+Work History
+Southmere University Sociology Dept
+Research Assistant | 09/2024 - present
+* Cleaned survey data in R; ran regressions; produced charts for papers
+* Built a small SQLite database of survey waves
+
+Education
+M.A. Sociology (in progress), B.A. 2024
+
+SYNTHETIC SAMPLE. Fictional person and companies.

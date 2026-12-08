@@ -1,0 +1,18 @@
+Aurelia Vance
+Chicago, IL | aurelia@example.com
+
+Profile
+B2B SaaS PM focused on billing.
+
+Work History
+Dovetail Fleet Software
+Product Manager | 09/2021 - present
+* Own invoicing and payments for 6,000 SMB customers; shipped card-on-file, lifting on-time payment 18%
+* Run 6 to 8 customer interviews a month; write PRDs; set quarterly roadmap with eng lead
+* Defined activation and revenue metrics; weekly SQL reviews
+
+Dovetail Fleet Software
+Business Analyst | 01/2019 - 08/2021
+* Requirements and UAT for scheduling module
+
+SYNTHETIC SAMPLE. Fictional person and companies.

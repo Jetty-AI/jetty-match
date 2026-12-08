@@ -1,0 +1,23 @@
+Viktor Andersen
+Backend Developer (Contract)
+Minneapolis, MN
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Independent contractor - Backend Developer
+Feb 2021 - Present
+- Clients include a regional bank and two logistics firms.
+- Built a reconciliation service in Python and Postgres that matches 2M transactions nightly.
+- Containerized and moved client workloads to managed Kubernetes (GKE); set up alerting and runbooks.
+
+Halberd Freight Systems - Software Developer
+Mar 2017 - Jan 2021
+- Wrote shipment tracking APIs in Python (Flask) and Go.
+- Owned the PostgreSQL schema and replication setup; on-call for the tracking platform.
+
+Pinecroft Data - Junior Developer
+Jun 2015 - Feb 2017
+- Maintained ETL jobs and internal Python tools.
+
+EDUCATION
+B.S. Mathematics, University of Minnesota, 2015

@@ -1,0 +1,17 @@
+Lauren Fitzgerald
+BI Analyst
+Lakewood, CO
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Trailmark Outfitters - Junior BI Analyst
+Sep 2025 - Present
+- Maintain Looker dashboards for e-commerce conversion and marketing spend.
+- Write SQL in BigQuery; handle ad-hoc requests from merchandising.
+
+Trailmark Outfitters - Analytics Co-op
+Jan 2025 - Aug 2025
+- Built Excel forecasts for seasonal inventory.
+
+EDUCATION
+B.S. Business Analytics, University of Denver, 2025

@@ -1,0 +1,22 @@
+Senior Data Scientist, Clinical Outcomes
+Hallowmere Health (fictional) - Boston, MA or Remote
+
+Hallowmere is a value-based care company. Our data science team measures whether our care programs actually improve outcomes and reduce cost for patients.
+
+What you will do
+- Estimate program impact using observational data: claims, EHR and pharmacy data.
+- Apply causal inference methods (matching, difference-in-differences, instrumental variables, synthetic controls).
+- Build risk models (readmission, utilization) and work with clinicians on how they are used.
+- Communicate results to clinical and executive audiences.
+
+Requirements
+- Minimum of 5 years of hands-on data science or applied statistics experience after your degree.
+- Strong Python or R and SQL.
+- Real experience with causal inference on observational data.
+- Experience with healthcare data (claims, EHR, clinical registries) is strongly preferred.
+
+Nice to have
+- MS or PhD in statistics, biostatistics, epidemiology, economics or similar.
+- Familiarity with HIPAA and working with PHI.
+
+Level: Senior individual contributor.

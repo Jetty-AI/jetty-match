@@ -1,0 +1,19 @@
+Trevor Wakefield
+Senior Data Scientist
+Boston, MA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Lantern & Loom Retail - Senior Data Scientist
+2019 - Present
+- Build weekly marketing performance dashboards in Tableau; report campaign ROAS to CMO.
+- Maintain email open-rate reports.
+
+Lantern & Loom Retail - Marketing Analyst
+2016 - 2019
+
+EDUCATION
+B.S. Marketing, Suffolk University, 2016
+
+SKILLS
+SQL, Tableau, Excel, Python (basic), causal inference, healthcare data

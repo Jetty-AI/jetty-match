@@ -1,0 +1,23 @@
+Priya Venkataraman
+Senior Software Engineer
+Austin, TX
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Tallowbrook Payments - Senior Software Engineer
+Mar 2020 - Present
+- Built and own the ledger posting service in Go, processing 40K writes per second with exactly-once semantics.
+- Led a zero-downtime migration of a 3 TB PostgreSQL cluster to partitioned tables.
+- Moved 14 services onto Kubernetes (EKS) with Helm, cutting deploy time from 40 to 6 minutes.
+- Primary on-call rotation lead; wrote the incident review process the team still uses.
+
+Gristline Software - Software Engineer
+Jun 2016 - Feb 2020
+- Wrote Python and Go APIs for an order management platform.
+- Introduced Kafka-based outbox pattern to replace dual writes.
+
+EDUCATION
+B.S. Computer Science, University of Texas at Dallas, 2016
+
+SKILLS
+Go, Python, PostgreSQL, Kubernetes, Kafka, Terraform, gRPC

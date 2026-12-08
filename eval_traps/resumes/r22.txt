@@ -1,0 +1,18 @@
+Ethan Kwon
+UX/UI Designer
+Portland, OR
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Tilbury Telehealth - UX/UI Designer
+Mar 2022 - Present
+- Own interaction design for the patient booking flow; cut drop-off by 27%.
+- Plan and moderate usability testing sessions; synthesize findings for the squad.
+- Built the shared component kit in Figma after migrating from Sketch.
+
+Mintleaf Studio - Junior Interaction Designer
+Aug 2020 - Feb 2022
+- Wireframes, clickable prototypes and visual polish for mobile banking clients.
+
+EDUCATION
+B.F.A. Graphic and Interaction Design, Portland State University, 2020

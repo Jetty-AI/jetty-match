@@ -1,0 +1,19 @@
+Daniel Ferreira
+Senior Software Engineer (Backend)
+Raleigh, NC
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Quarrystone Insurance Tech - Senior Software Engineer
+Sep 2019 - Present
+- Build policy and billing microservices in Kotlin and Java (Spring Boot) on PostgreSQL.
+- Designed saga-based workflow for policy issuance across 6 services; owns the Kafka topic design.
+- Services deployed on OpenShift (Kubernetes); led migration off VMs.
+
+Larkfield Systems - Software Engineer
+2014 - 2019
+- Java backend for a logistics tracking platform; Oracle and later Postgres.
+- On-call for the tracking API with 99.95% uptime target.
+
+EDUCATION
+B.S. Computer Science, NC State University, 2014

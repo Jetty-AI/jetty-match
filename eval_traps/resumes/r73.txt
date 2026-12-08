@@ -1,0 +1,19 @@
+Nikhil Bose
+Engineering Manager
+Charlotte, NC
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Quillfeather Cloud - Engineering Manager
+Feb 2025 - Present
+- Manage 6 engineers on the developer platform team.
+
+Quillfeather Cloud - Senior Software Engineer
+2019 - 2025
+- Built CI/CD and build caching; on-call lead.
+
+Tarnwell Software - Software Engineer
+2016 - 2019
+
+EDUCATION
+B.S. Computer Science, UNC Chapel Hill, 2016

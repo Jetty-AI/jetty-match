@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JJ Match</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e3e2dc; --accent:#1f5f8b; --ok:#2f7d4f; --warn:#a4532a; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#151514; --card:#1f1f1d; --ink:#ecebe6; --muted:#a3a29b; --line:#33332f; --accent:#6aa9d8; --ok:#6cc08f; --warn:#e09a6f; } }
+  * { box-sizing:border-box } body { margin:0; font:15px/1.5 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink) }
+  main { max-width:1100px; margin:0 auto; padding:24px 16px }
+  h1 { font-size:22px; margin:0 0 4px } .sub { color:var(--muted); margin:0 0 20px }
+  .grid { display:grid; grid-template-columns:minmax(0,380px) minmax(0,1fr); gap:20px } @media (max-width:800px){ .grid{grid-template-columns:1fr} }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:16px }
+  h2 { font-size:15px; margin:0 0 10px } label { display:block; font-size:13px; color:var(--muted); margin:10px 0 4px }
+  textarea,input[type=text],select { width:100%; border:1px solid var(--line); border-radius:6px; padding:8px; background:var(--bg); color:var(--ink); font:inherit }
+  textarea { min-height:180px }
+  select { width:auto; max-width:100% }
+  button { background:var(--accent); color:#fff; border:0; border-radius:6px; padding:8px 14px; font:inherit; cursor:pointer; margin-top:10px }
+  button.ghost { background:transparent; color:var(--accent); border:1px solid var(--line) }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center }
+  .res { border-top:1px solid var(--line); padding:12px 0 } .res:first-child{border-top:0}
+  .name { font-weight:600 } .score { font-variant-numeric:tabular-nums; font-weight:600; color:var(--accent) }
+  .why { color:var(--muted); margin:4px 0 } .tag { display:inline-block; font-size:12px; padding:1px 8px; border-radius:99px; border:1px solid var(--line); margin:2px 4px 0 0 }
+  .tag.ok { color:var(--ok) } .tag.miss { color:var(--warn) } .fail { color:var(--warn); font-size:13px }
+  .status { color:var(--muted); font-size:13px }
+  .scroll { overflow-x:auto } table { border-collapse:collapse; font-size:13px } th,td { text-align:left; padding:4px 12px 4px 0; border-top:1px solid var(--line); vertical-align:top }
+  td.n { font-variant-numeric:tabular-nums; white-space:nowrap } thead th { border-top:0 }
+  .lines { margin:4px 0; padding-left:18px }
+  @media print {
+    :root { --bg:#fff; --card:#fff; --ink:#000; --muted:#333; --line:#bbb; --accent:#000; --ok:#000; --warn:#000 }
+    .grid > section:first-child, .sub, button, select, input, .row label, details, #decStatus { display:none !important }
+    .grid { display:block } .card { border:0; padding:0 } .res { break-inside:avoid } main { max-width:none; padding:0 }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>JJ Match</h1>
+  <p class="sub">Upload a job and resumes, see a ranked list with reasons, and search the pool in plain words. Everything runs on this computer.</p>
+  <div class="grid">
+    <section>
+      <div class="card">
+        <h2>1. Candidates</h2>
+        <input type="file" id="files" multiple accept=".pdf,.docx,.txt,.md">
+        <div class="row">
+          <button id="upload">Upload resumes</button>
+          <button class="ghost" id="samples">Load sample data</button>
+          <button class="ghost" id="clear">Clear</button>
+        </div>
+        <p class="status" id="poolStatus"></p>
+      </div>
+      <div class="card">
+        <h2>2. Job</h2>
+        <div class="row" id="sampleJobs"></div>
+        <label for="job">Job description</label>
+        <textarea id="job" placeholder="Paste a job description. Lines starting with 'Must have:' become required skills."></textarea>
+        <label for="must">Must-have skills (optional, comma separated)</label>
+        <input type="text" id="must" placeholder="python, postgres">
+        <details><summary class="status">Weights</summary><div id="weights"></div></details>
+        <button id="rank">Rank candidates</button>
+      </div>
+      <div class="card">
+        <h2>From your ATS</h2>
+        <p class="status">Needs the ATS key set on the server. Read-only.</p>
+        <div class="row">
+          <select id="atsName"><option value="greenhouse">Greenhouse</option><option value="lever">Lever</option>
+            <option value="ashby">Ashby</option><option value="workable">Workable</option></select>
+          <button class="ghost" id="atsLoad">List open jobs</button>
+        </div>
+        <div class="row"><select id="atsJob" style="margin-top:10px"></select><button id="atsRank">Rank applicants</button></div>
+        <p class="status" id="atsStatus"></p>
+      </div>
+      <div class="card">
+        <h2>3. Search the pool</h2>
+        <input type="text" id="q" placeholder="senior PM with fintech and AI">
+        <div class="row" style="margin-top:8px">
+          <select id="fField"><option value="">Any field</option></select>
+          <select id="fLevel"><option value="">Any level</option></select>
+          <input type="text" id="fYears" placeholder="Min years" style="max-width:100px">
+          <input type="text" id="fLoc" placeholder="Location" style="max-width:140px">
+        </div>
+        <button id="search">Search</button>
+      </div>
+    </section>
+    <section class="card">
+      <h2 id="resTitle">Results</h2>
+      <p class="status">The AI ranks and explains. A person decides. Enter your name to record decisions.</p>
+      <div class="row">
+        <input type="text" id="reviewer" placeholder="Your name" style="max-width:240px">
+        <label style="margin:0"><input type="checkbox" id="blind"> Blind review (hide names)</label>
+      </div>
+      <button class="ghost" id="print">Print or save as PDF</button>
+      <p class="status" id="jobRead"></p>
+      <p class="status" id="decStatus"></p>
+      <div id="compare" class="scroll"></div>
+      <button id="seeCompare" style="position:fixed; right:16px; bottom:16px" hidden>See comparison</button>
+      <div id="results"><p class="status">Load sample data or upload resumes to start.</p></div>
+    </section>
+  </div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+function token() { try { return sessionStorage.getItem('jm_token') || ''; } catch (e) { return ''; } }
+async function api(path, opts = {}) {
+  const t = token();
+  if (t) opts.headers = Object.assign({}, opts.headers, { Authorization: 'Bearer ' + t });
+  const r = await fetch(path, opts);
+  if (r.status === 401) { askToken(); throw new Error('Sign in needed'); }
+  if (!r.ok) throw new Error(await r.text());
+  return r.json();
+}
+function askToken() {
+  const t = prompt('This server needs an access token. Paste yours:');
+  if (t) { try { sessionStorage.setItem('jm_token', t.trim()); } catch (e) {} location.reload(); }
+}
+async function refresh() { const h = await api('/health'); $('poolStatus').textContent = `${h.candidates} candidates in the pool. Parser: ${h.parser}. Embeddings: ${h.embedder}.`; }
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+const pts = n => n == null ? '' : (n > 0 ? '+' : '') + n;
+const label = (r, i) => $('blind').checked ? 'Candidate ' + (i + 1) : r.name;
+const quoted = (line, name) => '“' + ($('blind').checked ? line.split(name).join('(name)') : line).replace(/\.$/, '') + '”';
+function compare() {
+  const picked = [...document.querySelectorAll('.pick:checked')].map(b => +b.dataset.i);
+  $('seeCompare').hidden = picked.length < 2;
+  if (picked.length < 2) { $('compare').innerHTML = picked.length ? '<p class="status">Tick one more person to compare.</p>' : ''; return; }
+  const rs = picked.map(i => lastShown[1][i]);
+  const parts = [...new Set(rs.flatMap(r => r.breakdown.map(b => b.part)))];
+  const row = (name, cell, cls = '') => `<tr><th>${esc(name)}</th>${rs.map(r => `<td class="${cls}">${esc(cell(r))}</td>`).join('')}</tr>`;
+  $('compare').innerHTML = `<table><thead><tr><th>Compare</th>${rs.map((r, n) => `<th>${esc(label(r, picked[n]))}</th>`).join('')}</tr></thead><tbody>
+    ${row('Score', r => r.score, 'n')}${parts.map(p => row(p, r => pts((r.breakdown.find(b => b.part === p) || {}).points), 'n')).join('')}
+    ${row('Has', r => r.matched_skills.join(', ') || 'none')}${row('Does not show', r => r.missing_skills.join(', ') || 'none')}</tbody></table>`;
+}
+function show(title, results) {
+  lastShown = [title, results];
+  $('compare').innerHTML = ''; $('seeCompare').hidden = true;
+  $('resTitle').textContent = title;
+  if (!results.length) { $('results').innerHTML = '<p class="status">No matches.</p>'; return; }
+  $('results').innerHTML = results.map((r, i) => `
+    <div class="res">
+      <div class="row"><span class="name">${i + 1}. ${esc(label(r, i))}</span><span class="score">${r.score}</span>
+        ${r.passed_filters ? '' : '<span class="fail">fails must-haves</span>'}
+        <label style="margin:0"><input type="checkbox" class="pick" data-i="${i}"> Compare</label></div>
+      <p class="why">${esc(r.why)}</p>
+      <details data-cid="${esc(r.candidate_id)}"><summary class="status">Details</summary><p class="status">How the score adds up: ${r.breakdown.map(b => `${esc(b.part)} ${pts(b.points)}`).join('; ')}. Total ${r.score}.</p>
+        ${r.to_ask.length ? `<p class="status">Worth asking about:</p><ul class="lines status">${r.to_ask.map(q => `<li>${esc(q.skill)}: the job says ${esc(quoted(q.job_line || q.skill, r.name))}. ${
+          q.resume_line ? `The resume only mentions it: ${esc(quoted(q.resume_line, r.name))}.` : 'Not on the resume.'} If shown, the score would be ${q.score_if_shown}.</li>`).join('')}</ul>` : ''}<div class="detail status">Loading...</div></details>
+      ${(r.flags || []).map(f => `<p class="fail">${esc(f)}</p>`).join('')}
+      ${r.matched_skills.map(s => `<span class="tag ok">${esc(s)}</span>`).join('')}
+      ${r.missing_skills.map(s => `<span class="tag miss">no ${esc(s)}</span>`).join('')}
+      ${jobId ? `<div class="row">
+        <select class="reason" data-app="${esc(r.candidate_id)}" style="margin-top:10px">
+          <option value="">Reason (optional)</option>
+          ${Object.entries(codes).map(([d, cs]) => `<optgroup label="${d}">${cs.map(c => `<option value="${d}:${c}">${c.replace(/_/g, ' ')}</option>`).join('')}</optgroup>`).join('')}
+        </select>
+        ${['advance', 'hold', 'reject'].map(d => `<button class="ghost" data-app="${esc(r.candidate_id)}" data-dec="${d}">${d[0].toUpperCase() + d.slice(1)}</button>`).join('')}
+        <select data-app="${esc(r.candidate_id)}" class="outcome" style="margin-top:10px">
+          <option value="">Record outcome</option>
+          ${['screened', 'interviewed', 'offered', 'hired', 'declined', 'withdrew'].map(o => `<option>${o}</option>`).join('')}
+        </select></div>` : ''}
+    </div>`).join('');
+  document.querySelectorAll('.pick').forEach(b => b.onchange = compare);
+  document.querySelectorAll('[data-dec]').forEach(b => b.onclick = () => {
+    const sel = document.querySelector(`select.reason[data-app="${b.dataset.app}"]`).value.split(':');
+    if (sel[0] && sel[0] !== b.dataset.dec) { $('decStatus').textContent = `That reason is for ${sel[0]}, not ${b.dataset.dec}.`; return; }
+    record('/decisions', { job_id: jobId, application_id: b.dataset.app, decision: b.dataset.dec, reviewer: who(),
+      reason_code: sel[1] || null }, `${b.dataset.dec} recorded`);
+  });
+  document.querySelectorAll('details[data-cid]').forEach(d => d.ontoggle = async () => {
+    if (!d.open || d.dataset.loaded) return;
+    const c = await api('/candidates/' + encodeURIComponent(d.dataset.cid) + '?actor=' + encodeURIComponent(who() || 'web'));
+    const p = c.profile, ev = Object.entries(p.skill_evidence).sort((a, b) => b[1] - a[1]);
+    const label = w => w >= 1 ? 'used' : w >= 0.7 ? 'used long ago' : w >= 0.6 ? 'in summary' : 'listed only';
+    d.querySelector('.detail').innerHTML = `<p>Field: ${esc(p.work_field || 'not found')}. Level: ${esc(p.seniority || 'not found')}.
+      Years: ${p.years ?? 'not found'}. Titles: ${esc(p.titles.join(', ') || 'none found')}.</p>
+      ${p.years_lines.length ? `<p>Years counted from:</p><ul class="lines">${p.years_lines.map(l => `<li>${esc(quoted(l, c.name))}</li>`).join('')}</ul>` : ''}
+      <p>Skills, with the line that shows each:</p><ul class="lines">${ev.map(([s, w]) => `<li><span class="tag ${w >= 0.7 ? 'ok' : 'miss'}">${esc(s)}: ${label(w)}</span> ${esc(quoted(p.skill_lines[s] || '', c.name))}</li>`).join('')}</ul>`;
+    d.dataset.loaded = 1;
+  });
+  document.querySelectorAll('select.outcome').forEach(s => s.onchange = () => s.value && record('/outcomes',
+    { job_id: jobId, application_id: s.dataset.app, outcome: s.value, recorded_by: who() }, `${s.value} recorded`));
+}
+let jobId = null, codes = {}, lastShown = null, defaults = {};
+api('/weights/default').then(w => {
+  defaults = w;
+  $('weights').innerHTML = Object.entries(w).map(([k, v]) => `<label>${k}: <span id="wv-${k}">${Math.round(v * 100)}</span>%
+    <input type="range" min="0" max="100" value="${Math.round(v * 100)}" data-w="${k}" style="width:100%"></label>`).join('');
+  document.querySelectorAll('[data-w]').forEach(i => i.oninput = () => { $('wv-' + i.dataset.w).textContent = i.value; });
+}).catch(() => {});
+function currentWeights() {
+  const w = {}; let changed = false;
+  document.querySelectorAll('[data-w]').forEach(i => { w[i.dataset.w] = i.value / 100; if (Math.abs(i.value / 100 - defaults[i.dataset.w]) > 0.001) changed = true; });
+  return changed ? w : null;
+}
+$('atsLoad').onclick = async () => {
+  try { const jobs = await api('/ats/' + $('atsName').value + '/jobs');
+    $('atsJob').innerHTML = jobs.map(j => `<option value="${esc(j.id)}">${esc(j.title)}</option>`).join('');
+    $('atsStatus').textContent = `${jobs.length} open jobs.`;
+  } catch (e) { $('atsStatus').textContent = 'Could not reach the ATS: ' + e.message; }
+};
+$('atsRank').onclick = async () => {
+  try { const rows = await api('/ats/rank', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ats: $('atsName').value, job_id: $('atsJob').value, actor: who() || 'web' }) });
+    jobId = rows.length ? rows[0].job_id : null;
+    $('atsStatus').textContent = `${rows.length} applicants ranked. Nothing was written to the ATS.`;
+    show(`Applicants: ${$('atsJob').selectedOptions[0].textContent}`, rows);
+  } catch (e) { $('atsStatus').textContent = 'Could not rank: ' + e.message; }
+};
+api('/decisions/reason-codes').then(c => { codes = c; }).catch(() => {});
+$('print').onclick = () => window.print();
+$('seeCompare').onclick = () => $('compare').scrollIntoView({ block: 'center' });
+$('blind').onchange = () => lastShown && show(...lastShown);
+const who = () => $('reviewer').value.trim();
+async function record(path, body, msg) {
+  if (!who()) { $('decStatus').textContent = 'Enter your name first.'; return; }
+  try { await api(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    $('decStatus').textContent = `${msg} for ${$('blind').checked ? 'this candidate' : body.application_id} by ${who()}.`;
+  } catch (e) { $('decStatus').textContent = 'Not saved: ' + e.message; }
+}
+$('upload').onclick = async () => {
+  const fd = new FormData(); for (const f of $('files').files) fd.append('files', f);
+  if (!fd.has('files')) return alert('Pick one or more resume files first.');
+  await api('/candidates/upload', { method: 'POST', body: fd }); refresh();
+};
+$('samples').onclick = async () => {
+  const d = await api('/samples/load', { method: 'POST' });
+  $('sampleJobs').innerHTML = Object.keys(d.jobs).map(k => `<button class="ghost" data-k="${k}">${k.replace(/^j\d_/, '').replace(/_/g, ' ')}</button>`).join('');
+  $('sampleJobs').querySelectorAll('button').forEach(b => b.onclick = () => { $('job').value = d.jobs[b.dataset.k]; });
+  $('job').value = Object.values(d.jobs)[0]; refresh();
+};
+$('clear').onclick = async () => { await api('/candidates', { method: 'DELETE' }); refresh(); show('Results', []); };
+$('rank').onclick = async () => {
+  const must = $('must').value.split(',').map(s => s.trim().toLowerCase()).filter(Boolean);
+  const d = await api('/match', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ text: $('job').value, must_have: must.length ? must : null, weights: currentWeights() }) });
+  jobId = d.job.id;
+  const p = d.job.profile;
+  $('jobRead').textContent = 'Job read as: ' + [p.titles[0], p.seniority && p.seniority + ' level',
+    p.years != null && p.years + '+ years', p.skills.length && 'required: ' + p.skills.join(', '),
+    d.job.must_have.length && 'must-haves: ' + d.job.must_have.join(', ')].filter(Boolean).join('; ') + '.';
+  show(`Ranking for: ${d.job.title}`, d.results);
+};
+$('search').onclick = async () => {
+  jobId = null; $('jobRead').textContent = '';
+  const p = new URLSearchParams({ q: $('q').value, field: $('fField').value, level: $('fLevel').value, location: $('fLoc').value.trim() });
+  if ($('fYears').value.trim()) p.set('min_years', $('fYears').value.trim());
+  show(`Search: ${$('q').value}`, await api('/search?' + p));
+};
+api('/search/options').then(o => {
+  $('fField').innerHTML += o.fields.map(f => `<option value="${f}">${f.replace(/_/g, ' ')}</option>`).join('');
+  $('fLevel').innerHTML += o.levels.map(l => `<option>${l}</option>`).join('');
+}).catch(() => {});
+$('q').onkeydown = e => { if (e.key === 'Enter') $('search').click(); };
+refresh();
+</script>
+</body>
+</html>

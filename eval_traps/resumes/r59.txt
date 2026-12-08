@@ -1,0 +1,16 @@
+Jessica Laurent
+Data Scientist
+Providence, RI
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Narragansett Health System - Data Scientist
+2020 - Present
+- Built sepsis early-warning and readmission models from Epic EHR data.
+- Evaluated nurse follow-up program with matched cohort analysis; results used for budget decisions.
+
+Coldbrook Analytics - Data Analyst
+2018 - 2020
+
+EDUCATION
+M.S. Statistics, Brown University, 2018

@@ -1,0 +1,18 @@
+Owen Tadesse
+Senior Data Analyst
+Cleveland, OH
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Analyst who loves SQL and retail.
+
+EXPERIENCE
+Senior Data Analyst | Buckeye Department Stores | 2022-Present
+- Store performance dashboards in Power BI
+- Promo lift analyses
+
+Data Analyst | Buckeye Department Stores | 2020-2022
+- SQL reporting
+
+EDUCATION
+B.S. Statistics, Ohio State University, 2020

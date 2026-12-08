@@ -1,0 +1,22 @@
+Gareth Mbeki-Lund
+Senior Site Reliability Engineer
+Houston, TX
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Reliability engineer with 11 years improving uptime of rotating equipment.
+
+EXPERIENCE
+Senior Site Reliability Engineer | Gulfmark Power Station | 2018-Present
+- Own reliability program for 4 gas turbines; raised availability from 91% to 97%
+- Root cause failure analysis on bearings and pumps; vibration analysis
+- Built preventive maintenance schedules in SAP PM
+
+Reliability Engineer | Texcoast Refining | 2015-2018
+- FMEA for compressors; oil analysis program
+
+EDUCATION
+B.S. Mechanical Engineering, Texas A&M University, 2015
+
+SKILLS
+RCFA, FMEA, Vibration Analysis, SAP PM, Weibull, CMRP

@@ -1,0 +1,15 @@
+Ignatius Park
+Junior Developer
+Stamford, CT
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Developer at a regional insurer.
+
+EXPERIENCE
+Junior Developer | Constitution Mutual | Mar 2019 - Present
+- Maintain .NET claims system
+- Lead a 3-person maintenance squad
+
+EDUCATION
+B.S. Computer Science, UConn, 2018

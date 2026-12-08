@@ -1,0 +1,18 @@
+Maya Goldberg
+Product Designer
+Toronto, ON
+
+EXPERIENCE
+Routewise (fleet operations software) | Product Designer | Mar 2022 - Present
+- Lead designer for dispatch workflows; redesigned route builder, cutting task time 35% in usability tests
+- Plan and run research: 8 to 12 interviews per quarter, moderated usability sessions
+- Contributor to the design system: tables, filters, accessible form components (WCAG AA)
+- Prototype complex interactions in Figma, hand off with engineers in weekly reviews
+Pixelgrove Agency | UX Designer | Jan 2020 - Feb 2022
+- Web and mobile apps for 6 clients; wireframes through high fidelity
+
+EDUCATION
+B.Des. Interaction Design, Lakeshore College of Art, 2019
+Portfolio: mayagoldberg.example
+
+SYNTHETIC SAMPLE. Fictional person and companies.

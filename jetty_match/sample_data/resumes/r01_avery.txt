@@ -1,0 +1,17 @@
+Avery Quinn
+Senior Backend Engineer
+Remote
+
+SYNTHETIC SAMPLE RESUME. This person and these companies are fictional.
+
+Summary: 8 years of experience. Built payment ledger services at a fintech startup (Fictopay). Led migration to Kubernetes.
+
+Experience
+Fictional Co R01, Senior Backend Engineer, Jan 2022 - Present
+- Built payment ledger services at a fintech startup (Fictopay). Led migration to Kubernetes. Day to day work used Python, Django, FastAPI, Postgres.
+Example Corp, Backend Engineer, Jan 2018 - Dec 2021
+- Delivered projects using Kafka, AWS, Docker, Kubernetes, REST API.
+
+Skills: Python, Django, FastAPI, Postgres, Kafka, AWS, Docker, Kubernetes, REST API
+
+Education: Bachelor of Science, Fictional State University

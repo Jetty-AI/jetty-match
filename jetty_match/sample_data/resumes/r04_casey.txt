@@ -1,0 +1,17 @@
+Casey Brook
+Software Engineer
+Austin
+
+SYNTHETIC SAMPLE RESUME. This person and these companies are fictional.
+
+Summary: 2 years of experience. Junior engineer on an ecommerce checkout team.
+
+Experience
+Fictional Co R04, Software Engineer, Jan 2025 - Present
+- Junior engineer on an ecommerce checkout team. Day to day work used JavaScript, React.
+Example Corp, Software Engineer, Jan 2024 - Dec 2024
+- Delivered projects using Node.js, MongoDB.
+
+Skills: JavaScript, React, Node.js, MongoDB
+
+Education: Bachelor of Science, Fictional State University

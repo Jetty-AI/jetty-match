@@ -1,0 +1,10 @@
+Theo Marsh
+Staff Software Engineer
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+Experience
+Fictional Works 4, Staff Software Engineer, Jan 2015 - Dec 2025
+- Day to day work used go and kubernetes.
+
+Education
+Bachelor of Science, Fictional State University

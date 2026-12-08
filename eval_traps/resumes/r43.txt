@@ -1,0 +1,21 @@
+Rachel Nakamura
+Senior QA Automation Engineer
+San Jose, CA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Silverbirch Software - Senior QA Automation Engineer
+May 2019 - Present
+- Built end-to-end test suites in Python and Selenium for a SaaS product.
+- Spin up ephemeral Kubernetes test environments; seed Postgres fixtures for tests.
+- Maintain CI pipelines in Jenkins.
+
+Silverbirch Software - QA Analyst
+2016 - 2019
+- Manual and exploratory testing; wrote test plans.
+
+EDUCATION
+B.S. Information Technology, San Jose State University, 2016
+
+SKILLS
+Python, Selenium, Pytest, Kubernetes, PostgreSQL, Jenkins, Go (basic), distributed systems testing

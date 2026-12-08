@@ -1,0 +1,15 @@
+Yuki Fairbrother
+Raleigh, NC | yuki@example.com
+
+Employment
+Senior Software Engineer (Frontend), Glassbrook Studio  (February 2018 to now)
+- Lead React and TypeScript web app architecture; design system components
+- Performance budgets and accessibility audits
+
+Web Developer, Kestrel Creative  (September 2014 to January 2018)
+- Built marketing sites in JavaScript
+
+Core Skills
+React, TypeScript, CSS, Node (light), GraphQL client
+
+SYNTHETIC SAMPLE. Fictional person and companies.

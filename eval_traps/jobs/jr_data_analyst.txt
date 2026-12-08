@@ -1,0 +1,22 @@
+Junior Data Analyst
+Fernhollow Outdoor Co. (fictional) - Denver, CO
+
+We are a growing direct-to-consumer retailer and we need a Junior Data Analyst to help our merchandising and marketing teams answer questions with data. This is an entry-level role with lots of mentorship from our senior analysts.
+
+What you will do
+- Write SQL to pull and clean data from our warehouse.
+- Build and maintain dashboards in Tableau (we are also piloting Looker).
+- Use Excel or Google Sheets for quick analyses, pivot tables and forecasts.
+- Present findings to non-technical stakeholders in plain language.
+
+What we are looking for
+- Minimum of 1 yr of hands-on analytics experience; internships, co-ops and research assistant roles count.
+- Working knowledge of SQL (joins, aggregations, window functions are a plus).
+- Experience with at least one BI or dashboarding tool.
+- A degree in a quantitative field, or equivalent practical experience.
+
+Nice to have
+- Python or R for analysis.
+- Retail or e-commerce exposure.
+
+This is a junior position, roughly 0 to 3 years of experience. Candidates with significantly more experience will likely find the scope too narrow.

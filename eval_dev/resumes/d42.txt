@@ -1,0 +1,18 @@
+Ingrid Achterberg
+UX Engineer
+Brooklyn, NY
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Designer turned engineer bridging Figma and code.
+
+EXPERIENCE
+UX Engineer | Moonbeam Bank | Apr 2024 - Present
+- Build React prototypes and production components for design system
+- Write TypeScript component APIs and Storybook docs
+
+Product Designer | Moonbeam Bank | 2021-2024
+- Designed onboarding flows in Figma
+
+EDUCATION
+B.F.A. Communication Design, Pratt Institute, 2021

@@ -1,0 +1,7 @@
+Senior Data Scientist
+Fictional company: Wellspring Health (healthcare, Boston or Remote)
+Build machine learning models that predict patient outcomes from clinical data.
+You have 5+ years with Python, statistics, SQL and PyTorch.
+Must have: Python, Machine Learning
+
+SYNTHETIC SAMPLE JOB. This company is fictional.

@@ -1,0 +1,20 @@
+Marcus Okafor
+Platform Engineer
+Denver, CO
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Hollin & Pike Retail Cloud - Staff Platform Engineer
+Jan 2021 - Present
+- Designed the event-driven order pipeline (Golang, SQS, Postgres) that handles Black Friday peaks of 25K rps.
+- Run our container orchestration layer: 300+ workloads across three K8s clusters, autoscaling and canary rollouts.
+- Owner of the idempotency library adopted by 20 teams.
+
+Bramblewood Media - Backend Developer
+Aug 2015 - Dec 2020
+- Built content APIs in Golang and Python backed by Postgres and Redis.
+- Cut p99 latency from 900ms to 120ms through query tuning and connection pooling.
+- Rotated on the 24x7 pager for the API tier.
+
+EDUCATION
+B.Eng. Software Engineering, Colorado School of Mines, 2015

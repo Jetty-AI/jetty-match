@@ -1,0 +1,17 @@
+Marisol Vega
+Data Analyst
+Golden, CO
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Clearwater Environmental Labs - Data Analyst
+Jun 2024 - Present
+- Log and verify sample results from water quality testing into the LIMS.
+- Run instrument calibration checks and flag out-of-range readings.
+- Prepare chain-of-custody documentation for regulators.
+
+Clearwater Environmental Labs - Lab Technician
+2021 - 2024
+
+EDUCATION
+B.S. Chemistry, Colorado School of Mines, 2021

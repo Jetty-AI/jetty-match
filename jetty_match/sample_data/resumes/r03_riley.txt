@@ -1,0 +1,17 @@
+Riley Moss
+Staff Software Engineer
+San Francisco
+
+SYNTHETIC SAMPLE RESUME. This person and these companies are fictional.
+
+Summary: 12 years of experience. Owned trading systems for a fintech marketplace. Mentored engineers.
+
+Experience
+Fictional Co R03, Staff Software Engineer, Jan 2020 - Present
+- Owned trading systems for a fintech marketplace. Mentored engineers. Day to day work used Go, Python, Kafka, Postgres.
+Example Corp, Software Engineer, Jan 2014 - Dec 2019
+- Delivered projects using Kubernetes, Terraform, AWS, CI/CD.
+
+Skills: Go, Python, Kafka, Postgres, Kubernetes, Terraform, AWS, CI/CD
+
+Education: Bachelor of Science, Fictional State University

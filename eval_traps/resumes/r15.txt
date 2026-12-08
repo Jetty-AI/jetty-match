@@ -1,0 +1,22 @@
+Aisha Rahman
+Associate Product Manager
+New York, NY
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Fintech PM experienced in roadmap ownership, payments, ACH, RTP, NACHA, card networks, B2B, APIs, discovery, sponsor banks, compliance, money movement, treasury and metrics.
+
+EXPERIENCE
+Paywhistle - Associate Product Manager
+Jun 2025 - Present
+- Write tickets and acceptance criteria for the payouts team.
+- Helped run a customer survey on invoice payments.
+
+Paywhistle - Product Intern
+Jun 2024 - Aug 2024
+
+EDUCATION
+B.S. Business Administration, NYU Stern, 2025
+
+SKILLS
+Roadmap ownership, payments, ACH, RTP, wires, card payouts, NACHA, sponsor banks, KYC, AML, B2B SaaS, APIs, Jira, SQL, Figma, A/B testing

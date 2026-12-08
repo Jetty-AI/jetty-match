@@ -1,0 +1,18 @@
+Product Manager
+Department: Product, Billing and Invoicing
+Level: Mid-level (PM II)
+Location: Austin, TX or remote (US)
+
+About the role
+You will own the roadmap for our invoicing product used by small and mid-size businesses. You will work with a team of six engineers and a product designer to discover problems, define solutions and ship outcomes.
+
+Required
+- 3 to 5 years of product management experience, ideally in B2B SaaS
+- Proven discovery practice: customer interviews, problem framing, prioritization
+- Experience writing clear requirements and running delivery with engineering and design
+- Defines success metrics and uses data to make decisions
+
+Preferred
+- Fintech, payments or billing products
+- API or platform products
+- Basic SQL for self-serve analysis

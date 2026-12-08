@@ -1,0 +1,23 @@
+Fiona Adeyemi-Hart
+Head of Analytics
+Chicago, IL
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Data leader across analytics, data science and engineering.
+
+EXPERIENCE
+Head of Analytics | Maplecart Grocery | Feb 2019 - Present
+- Lead 28 people across analytics, data science and data engineering via 4 managers
+- Moved company from on-prem SQL Server to Snowflake and dbt; governance program for PII
+- Demand forecasting models cut fresh food waste 18% ($9M a year)
+- Own $4.5M budget; present monthly to exec team
+
+Senior Manager, Data Science | Maplecart Grocery | 2015-2019
+- Built DS team from 2 to 9; pricing and promotions models
+
+Data Scientist | Harlow Consulting | 2011-2015
+- Retail analytics engagements
+
+EDUCATION
+M.S. Statistics, University of Chicago, 2011

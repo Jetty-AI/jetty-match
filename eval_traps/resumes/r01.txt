@@ -1,0 +1,19 @@
+Brandon Pike
+ML Engineer
+Austin, TX
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Staff-level thinking ML engineer: PyTorch, TensorFlow, ranking, recommender systems, feature store, model serving, distributed training, GPUs, LLMs, RAG, Kubeflow, MLflow, Ray, Triton, A/B testing.
+
+EXPERIENCE
+Glimmer Labs - ML Engineer
+Mar 2025 - Present
+- Built a RAG chatbot prototype for internal docs.
+- Wrote notebooks to compare embedding models.
+
+EDUCATION
+B.S. Computer Science, Texas State University, 2025
+
+SKILLS
+PyTorch, TensorFlow, JAX, ranking, recommendations, feature store, model serving, distributed training, GPUs, CUDA, LLMs, RAG, Kubeflow, MLflow, Ray, Triton, Spark, Kubernetes

@@ -1,0 +1,21 @@
+Bradley Okafor
+Senior Backend Engineer
+Phoenix, AZ
+
+SUMMARY
+Senior backend engineer with 10+ years building scalable distributed systems in Java and Go.
+
+EXPERIENCE
+Mesaline Logistics | Senior Backend Engineer | 2024 - Present
+- Java microservices for shipment tracking, Kafka event consumers, PostgreSQL
+- Promoted from Backend Engineer after 18 months
+Mesaline Logistics | Backend Engineer | Jun 2023 - 2024
+- Built CRUD APIs and SQL reports
+Codeforge Bootcamp | Student | Sep 2022 - Feb 2023
+Copper Canyon Auto | Service Advisor | 2014 - 2022
+- Managed repair orders and customer communication
+
+EDUCATION
+Certificate, Full Stack Development, Codeforge Bootcamp
+
+SYNTHETIC SAMPLE. Fictional person and companies.

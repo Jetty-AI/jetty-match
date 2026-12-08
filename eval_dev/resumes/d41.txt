@@ -1,0 +1,18 @@
+Siobhan Mwangi
+Graduate Engineer
+Jersey City, NJ
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Graduate engineer on a payments team.
+
+EXPERIENCE
+Graduate Engineer | Coinwell Payments | Sept 2025 - Present
+- Java REST endpoints for refunds; JUnit tests
+- On-call shadow rotation
+
+Software Intern | Coinwell Payments | Jun 2024 - Aug 2024
+- Built SQL data quality checks
+
+EDUCATION
+B.Eng. Computer Engineering, Stevens Institute of Technology, 2025

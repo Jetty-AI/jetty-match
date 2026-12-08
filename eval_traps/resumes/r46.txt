@@ -1,0 +1,17 @@
+Natalie Osei
+Operations Analyst
+Aurora, CO
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Ridgeway Distribution - Operations Analyst
+Feb 2024 - Present
+- Track warehouse throughput in Excel with pivot tables and VLOOKUPs.
+- Learned SQL on the job to pull order data; wrote first queries for monthly reporting.
+
+Ridgeway Distribution - Shift Supervisor
+2020 - 2024
+
+EDUCATION
+B.A. Business, Metropolitan State University of Denver, 2020
+Google Data Analytics Certificate, 2023

@@ -1,0 +1,19 @@
+Owen Gallagher
+Senior Software Engineer
+Chicago, IL
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Thornbury Logistics - Senior Software Engineer, ML Platform
+Jan 2024 - Present
+- Built model deployment pipeline and serving infrastructure for the data science team.
+
+Thornbury Logistics - Senior Software Engineer
+2016 - 2023
+- Distributed routing services in Scala and Go.
+
+Ellwood Systems - Software Engineer
+2012 - 2016
+
+EDUCATION
+B.S. Computer Science, University of Illinois, 2012

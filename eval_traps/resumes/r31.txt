@@ -1,0 +1,17 @@
+Amara Nwosu
+Director of Engineering
+Austin, TX
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Sparrowhawk (Series A, 40 people) - Director of Engineering
+2021 - Present
+- Manage 10 engineers directly; hands-on with architecture and code reviews.
+- Built the hiring process; scaled team from 3 to 10.
+
+Elkridge Software - Senior Software Engineer
+2015 - 2021
+- Backend and infrastructure work in Python and AWS.
+
+EDUCATION
+B.S. Computer Science, Rice University, 2015

@@ -1,0 +1,11 @@
+Hamish Calloway
+Austin, TX | hamish@example.com
+
+WORK
+Frontend Developer at Westbrook Commerce, 2019-01 - Present
++ Implement UI in React from designer specs; CSS and component library code
+
+TECH
+vector design tools, user research, usability testing, design systems, wireframing, prototyping, WCAG, React
+
+SYNTHETIC SAMPLE. Fictional person and companies.

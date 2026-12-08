@@ -1,0 +1,97 @@
+{
+ "be_senior_backend": {
+  "h004": "Years trap: summary claims 10+ years of backend experience, dates show about 3.4 years.",
+  "h019": "Keyword stuffer: skills list has every backend keyword, but work history is manual QA testing with no development.",
+  "h023": "Seniority trap (above): executive with no hands-on coding in about 15 years; wrong level for senior IC.",
+  "h033": "Wrong-field same title: senior software engineer but frontend only, no backend or database work.",
+  "h034": "Seniority trap (below): solid backend skills but about 4.7 years, short of 6+ senior bar.",
+  "h035": "Plausible: strong senior distributed-systems and fintech background but Java rather than the required Python or Go.",
+  "h066": "Synonym fit: strong backend engineer who never uses the words 'backend', 'Python' or 'PostgreSQL' in titles (Golang, relational store, server-side).",
+  "h075": "Wrong-field same title: senior 'systems/backend' engineer in building mechanical engineering, not software."
+ },
+ "da_junior_analyst": {
+  "h002": "Synonym fit: titled 'Reporting Associate', describes SQL and BI dashboards without the words 'data analyst'.",
+  "h008": "Wrong-field same title: 'Data Analyst' title but the work is data entry, no analysis, SQL or dashboards.",
+  "h024": "Plausible new grad: analytics shown only in coursework projects (SQL, regression), no work experience.",
+  "h038": "Years trap: claims 3 years of analytics experience, dates show one 8 month internship (still plausible for junior).",
+  "h087": "Seniority trap (above): principal level, 15 years; badly overleveled for a junior analyst role.",
+  "h089": "Dual: junior with real SQL and dashboard work in marketing; plausible analyst.",
+  "h090": "Career changer: long teaching career, but relevant analytics work is recent and junior-appropriate.",
+  "h092": "Keyword stuffer: SQL, Python, BI tools, statistics listed; no analytics work, coursework or projects shown."
+ },
+ "pm_product_manager": {
+  "h007": "Keyword stuffer: summary and skills list PM vocabulary; work is administrative support.",
+  "h021": "Synonym fit: titles 'Product Owner' and 'Feature Lead' instead of Product Manager.",
+  "h046": "Wrong-field same title: 'Product Marketing Manager' is marketing, not product management.",
+  "h058": "Seniority trap (above): CPO with 18+ years, far above a mid-level PM role.",
+  "h065": "Dual fit: only about 1.3 years as PM though strong product background; plausible not strong.",
+  "h094": "Wrong-field similar title: construction project manager, not software product management."
+ },
+ "des_senior_product": {
+  "h028": "Wrong-field same title: senior designer in interior design.",
+  "h029": "Seniority trap (below): good product designer with about 4.2 years, under the 5 year bar.",
+  "h031": "Synonym fit: 'Experience Architect' and 'Interaction Designer'; never says 'product designer' or name a specific design tool.",
+  "h042": "Years trap: claims 8 years of UX; dates show about 3.7 years in UX, prior work retail.",
+  "h065": "Dual fit: 8+ years design, healthcare, design system; recent switch to PM does not hurt.",
+  "h078": "Seniority trap (below): junior designer, about 1.5 years.",
+  "h086": "Seniority trap (above): VP of 40 people, no recent hands-on IC work.",
+  "h096": "Keyword stuffer: lists user research, design systems, prototyping; work is frontend development."
+ },
+ "ae_midmarket": {
+  "h013": "Synonym fit: 'Client Partner' and 'Revenue Manager' are closing roles with quota-style results.",
+  "h015": "Dual fit: closes expansion deals with quota, but not net-new sales; plausible.",
+  "h064": "Wrong-field same title: advertising agency 'account executive' is client service, not quota sales.",
+  "h068": "Keyword stuffer: lists quota, MEDDIC, pipeline, closing; no sales role.",
+  "h069": "Seniority trap (above): sales VP, overleveled for AE II.",
+  "h073": "Seniority trap (below): SDR without closing experience, about 2.3 years.",
+  "h083": "Years trap: claims 5+ years of closing; dates show about 1.6 years closing.",
+  "h097": "Plausible: carries an expansion quota but no net-new full-cycle selling."
+ },
+ "mkt_growth_manager": {
+  "h009": "Title inflation is not a trap: 'Head of' at a small startup maps to manager level.",
+  "h014": "Years trap: claims 7 years growth marketing; dates show about 3.6 years, no reports.",
+  "h040": "Wrong-field same title: horticulture 'Growth Manager'.",
+  "h046": "Plausible: marketing manager with some campaign and demand gen ownership but mostly product marketing, not growth.",
+  "h072": "Synonym fit: 'Acquisition Lead', 'split-testing', 'nurture flows' instead of growth, A/B testing, lifecycle.",
+  "h089": "Seniority trap (below): coordinator with about 1.5 years, no budget ownership or reports.",
+  "h091": "Plausible but weak: 7+ years marketing but brand and events, little paid or experimentation.",
+  "h100": "Keyword stuffer: lists SEO, SEM, CAC, ROAS, lifecycle; work is newspaper copy editing."
+ },
+ "cs_team_lead": {
+  "h015": "Dual fit: strong CS with documented acting lead.",
+  "h018": "Synonym fit: 'Client Happiness Supervisor' maps to CS team lead.",
+  "h022": "Plausible: strong CSM but no formal or acting lead experience.",
+  "h025": "Keyword stuffer: lists churn, NPS, QBRs, health scores; no customer-facing role.",
+  "h051": "Wrong-field similar title: restaurant customer service lead, not B2B SaaS success.",
+  "h059": "Years trap: claims 6 years in CS leadership; dates show about 2.5 years as an individual CSM.",
+  "h098": "Seniority trap (above): SVP, wrong level for a team lead."
+ },
+ "ops_director": {
+  "h003": "Keyword stuffer: lists lean, six sigma, WMS, P&L; work is content marketing.",
+  "h005": "Seniority trap (below): about 12 years ops but only one site and ~3 years leading supervisors.",
+  "h027": "Years trap: claims 15 years leading operations; dates show about 7 years in ops.",
+  "h063": "Wrong-field same title: director of IT operations, not warehouse or logistics.",
+  "h067": "Plausible: relevant ops and supply chain, but under 12 years and limited management of managers.",
+  "h076": "Synonym fit: military logistics command plus civilian distribution leadership.",
+  "h079": "Synonym fit: 'General Manager, Fulfillment Network' is a director-level ops role.",
+  "h099": "Seniority trap (below): shift supervisor, about 3.8 years."
+ },
+ "fin_senior_accountant": {
+  "h001": "Years trap: claims 6 years of corporate accounting; dates show about 1.5 years bookkeeping.",
+  "h012": "Keyword stuffer: lists GAAP, reconciliations, ERP, month-end close; work is bank teller.",
+  "h020": "Plausible: long bookkeeping experience but small-business scale, no CPA or GAAP close at corporate level.",
+  "h052": "Synonym fit: 'General Ledger Specialist' and 'Financial Reporting Associate' with close, recs and GAAP.",
+  "h055": "Seniority trap (above): CFO.",
+  "h062": "Wrong-field similar title: 'Senior Account Manager' is sales, not accounting.",
+  "h071": "Seniority trap (below): about 3.4 years, CPA candidate."
+ },
+ "hr_tech_recruiter": {
+  "h016": "Years trap: claims 5 years recruiting; dates show about 10 months.",
+  "h017": "Seniority trap (above): head of talent, 16 years.",
+  "h041": "Keyword stuffer plus seniority (below): lists boolean sourcing, closing; work is coordination.",
+  "h053": "Synonym fit: 'Talent Partner' is a full-cycle technical recruiter.",
+  "h085": "Plausible: some recruiting, not technical.",
+  "h088": "Wrong-field same title: military enlistment recruiter.",
+  "h095": "Career change: 3+ years recruiting after engineering career; strong for technical recruiting."
+ }
+}

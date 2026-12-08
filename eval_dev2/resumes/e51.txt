@@ -1,0 +1,16 @@
+Elena Vasquez
+Product Manager
+Austin, TX
+
+EXPERIENCE
+Tallyroot (B2B accounting SaaS) - Product Manager, Feb 2022 - Present
+- Own accounts payable roadmap; ran 40+ customer interviews to reframe approval workflows, raising feature adoption from 18% to 47%
+- Write PRDs and run sprint planning with 7 engineers and a designer
+- Defined activation metric and built self-serve queries in SQL
+- Shipped a public bills API used by 300 partners
+Tallyroot - Associate Product Manager, Sep 2020 - Jan 2022
+
+EDUCATION
+B.S. Industrial Engineering, Gulf Coast University, 2020
+
+SYNTHETIC SAMPLE. Fictional person and companies.

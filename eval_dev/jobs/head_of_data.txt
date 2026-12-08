@@ -1,0 +1,17 @@
+Head of Data (Director)
+Company: Corvane Retail Group (fictional) | Chicago, IL | Level: Director, reports to CTO
+
+About the role
+Lead data engineering, analytics and data science (about 25 people across three teams) and set data strategy for the company.
+
+Required
+- Twelve or more years in data roles (analytics, data engineering, or data science)
+- At least five years managing teams, including managing managers
+- Built or scaled a modern data platform (cloud warehouse, pipelines, governance)
+- Track record delivering analytics and ML that changed business decisions
+- Executive communication and budget ownership
+
+Preferred
+- Retail or e-commerce experience
+- Experience hiring and growing teams of 15 or more
+- Data privacy and governance programs

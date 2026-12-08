@@ -1,0 +1,18 @@
+Data Analyst I (Junior)
+Company: Coppergate Home Goods (fictional), omnichannel retailer
+Level: Entry level / Junior
+
+What you'll do
+Build recurring reports and dashboards for merchandising and store ops, answer ad hoc questions with data, and keep metric definitions clean.
+
+Requirements
+- 0 to 2 years of experience in an analytics, reporting or similar role (internships count)
+- Working SQL (joins, aggregations, window functions a plus)
+- Strong Excel or Google Sheets (pivot tables, lookups)
+- Experience building dashboards in a BI tool
+- Bachelor's degree or equivalent practical experience
+
+Nice to have
+- Python or R for analysis
+- Basic statistics (A/B test reading, confidence intervals)
+- Retail or e-commerce exposure

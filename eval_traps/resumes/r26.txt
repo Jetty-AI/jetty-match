@@ -1,0 +1,18 @@
+Diego Morales
+Reporting Analyst
+Phoenix, AZ
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Cactusbloom Home Goods - Reporting Analyst
+Apr 2025 - Present
+- Write Postgres queries to build weekly sales and inventory reports.
+- Built Power BI reports for store managers; replaced 12 manual spreadsheets.
+- Present weekly numbers to the regional ops lead.
+
+Cactusbloom Home Goods - Operations Intern
+Jun 2024 - Aug 2024
+- Spreadsheet modeling of staffing needs.
+
+EDUCATION
+B.S. Economics, Arizona State University, 2024

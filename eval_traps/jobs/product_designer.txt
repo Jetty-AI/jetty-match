@@ -1,0 +1,21 @@
+Product Designer
+Lumenvale Health Apps (fictional) - Seattle, WA or Remote
+
+We build mobile and web apps that help people manage chronic conditions. We are hiring a mid-level Product Designer to own end-to-end design for one of our product squads.
+
+What you will do
+- Take features from problem framing through user research, flows, wireframes, prototypes and polished UI.
+- Run usability studies and turn findings into design decisions.
+- Contribute to and help evolve our design system in Figma.
+- Work daily with a PM and engineers; ship, measure and iterate.
+
+What you bring
+- 3+ years designing digital products (apps or web) that shipped to real users.
+- A portfolio showing interaction design and visual craft, plus the reasoning behind it.
+- Fluency in Figma, including components and prototyping.
+- Comfort doing your own lightweight user research.
+
+Bonus
+- Healthcare, accessibility or mobile-first experience.
+
+Level: Product Designer II (mid-level). This is a hands-on individual contributor role.

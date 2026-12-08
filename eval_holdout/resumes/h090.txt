@@ -1,0 +1,18 @@
+Corinne Abernethy
+Denver, CO | corinne@example.com
+
+About
+Former math teacher now doing retail analytics.
+
+Professional Experience
+Insights Coordinator at Wavecrest Furniture, 2025 - Current
+  Answer merchandising questions with SQL; built margin dashboard for buyers
+  Automated an Excel weekly report with Python
+
+High School Math Teacher at Larchmont Unified (fictional), 2016 - 2024
+  Taught algebra and AP statistics
+
+Data Analytics Bootcamp at Self-funded, 2024 - 2024
+  Capstone: churn analysis on retail dataset
+
+SYNTHETIC SAMPLE. Fictional person and companies.

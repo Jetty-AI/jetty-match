@@ -1,0 +1,23 @@
+Tyler Brennan
+Backend Engineer
+Remote
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Passionate backend engineer with expertise in Go, Python, Postgres, PostgreSQL, Kubernetes, K8s, distributed systems, microservices, Kafka, Terraform, gRPC, Redis, AWS, GCP, Azure, Docker, Helm, ArgoCD, event streaming, payments, ledgers, observability, SRE.
+
+EXPERIENCE
+Sproutline Apps - Junior Software Engineer
+Jul 2025 - Present
+- Fixed bugs in an internal admin dashboard.
+- Wrote unit tests for a Python API.
+
+Sproutline Apps - Software Engineering Intern
+May 2024 - Aug 2024
+- Built a small Go CLI tool to seed test data.
+
+EDUCATION
+B.S. Information Systems, Western Plains State University, 2025
+
+SKILLS
+Go, Golang, Python, Postgres, PostgreSQL, Kubernetes, K8s, Docker, Kafka, Terraform, distributed systems, microservices, gRPC, REST, Redis, AWS, GCP, Azure, Helm, ArgoCD, Prometheus, Grafana, payments, ledgers

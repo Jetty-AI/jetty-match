@@ -1,0 +1,20 @@
+Callum Mackenzie
+Head of Platform
+Remote (Atlanta, GA)
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Brightharbour Tech - Head of Platform
+Jun 2022 - Present
+- Line management of 8 engineers; responsible for hiring, coaching, performance and career growth.
+- Own developer tooling, build systems and the AWS platform.
+
+Brightharbour Tech - Team Lead, Platform
+Jan 2020 - May 2022
+- People leadership for 5 engineers while remaining hands-on with Terraform and CI pipelines.
+
+Glenmoray Systems - Software Engineer
+2014 - 2019
+
+EDUCATION
+B.Sc. Computing, University of Edinburgh, 2014

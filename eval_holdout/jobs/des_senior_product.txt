@@ -1,0 +1,18 @@
+Senior Product Designer
+Company: Fernhollow Health (fictional), patient scheduling app
+Level: Senior
+
+Responsibilities
+Lead end-to-end design for our patient and clinic apps: research, flows, wireframes, high fidelity UI, prototypes and handoff. Contribute to our design system.
+
+Required qualifications
+- Five or more years designing digital products (product, UX or interaction design)
+- Portfolio showing shipped end-to-end work and your process
+- Experience running user research and usability testing
+- Fluency in modern collaborative design and prototyping tools
+- Experience contributing to or building a design system
+
+Preferred
+- Healthcare or regulated industry
+- Accessibility (WCAG) expertise
+- Mentoring designers

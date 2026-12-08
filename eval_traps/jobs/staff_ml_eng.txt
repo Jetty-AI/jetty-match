@@ -1,0 +1,23 @@
+Staff Machine Learning Engineer, Ranking
+Quillmere (fictional) - San Francisco, CA or Remote
+
+Quillmere runs a large content marketplace. Our ranking and recommendations stack decides what millions of people see each day. We are hiring a Staff ML Engineer to set the technical direction for the ranking platform.
+
+Responsibilities
+- Own the architecture of our candidate generation and ranking systems end to end.
+- Build and improve model training pipelines, feature stores and low-latency model serving.
+- Drive online experimentation and make calls on model launches.
+- Lead cross-team technical initiatives and mentor senior engineers.
+
+Minimum qualifications
+- 10+ years of software engineering experience, including at least five years building and shipping machine learning systems to production.
+- Deep experience with deep learning frameworks (PyTorch or TensorFlow).
+- Experience operating ML systems at scale: training at scale, serving under latency budgets, monitoring for drift.
+- Demonstrated technical leadership across teams.
+
+Preferred qualifications
+- Recommender systems, search ranking or ads ranking.
+- Distributed training, GPUs, and feature platform design.
+- MS or PhD in a related field.
+
+Level: Staff (senior individual contributor, above Senior).

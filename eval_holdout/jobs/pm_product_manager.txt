@@ -1,0 +1,17 @@
+Product Manager, Billing (Mid level)
+Company: Tessellate Cloud (fictional), B2B SaaS for field service businesses
+Level: Product Manager II (mid)
+
+The role
+Own the billing and invoicing product area end to end: discovery, prioritization, roadmap, delivery with an 8 person engineering squad, and outcomes.
+
+Must have
+- At least three years working as a product manager (or product owner) on software products
+- B2B SaaS experience
+- Hands-on customer discovery and translating findings into specs and roadmaps
+- Defining success metrics and measuring outcomes after launch
+- Comfortable partnering closely with engineering and design
+
+Bonus
+- Technical background or ability to write SQL
+- Payments, billing or fintech domain

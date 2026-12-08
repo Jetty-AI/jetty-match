@@ -1,0 +1,18 @@
+Lucas Ferreira-Odum
+Software Engineer I
+Philadelphia, PA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+First-year engineer.
+
+EXPERIENCE
+Software Engineer I | Libertybell Health | Jul 2025 - Present
+- TypeScript APIs for appointment reminders
+- Wrote integration tests
+
+Software Engineering Intern | Libertybell Health | Summer 2024
+- Internal admin tool in React
+
+EDUCATION
+B.S. Computer Science, Temple University, 2025

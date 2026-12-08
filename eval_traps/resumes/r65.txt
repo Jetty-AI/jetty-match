@@ -1,0 +1,17 @@
+Isaac Whitfield
+Data Analyst
+Fort Collins, CO
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Larkspur Market Co. - Data Analyst
+Oct 2025 - Present
+- Build Tableau dashboards on store and online sales; SQL against Redshift.
+- Ran a pricing analysis that informed the spring promo calendar.
+
+Colorado State University, Dept. of Economics - Research Assistant
+Aug 2023 - May 2025
+- Cleaned and analyzed survey data in R and Stata; wrote summaries for faculty.
+
+EDUCATION
+B.A. Economics, Colorado State University, 2025

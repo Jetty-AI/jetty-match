@@ -1,0 +1,17 @@
+Megan Castellano
+Senior Product Manager
+Boston, MA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Brightlesson Learning - Senior Product Manager
+Jul 2020 - Present
+- Own the roadmap for a K-12 classroom platform used by 2M students.
+- Shipped district billing and subscription management; partnered with engineering on APIs for SIS integrations.
+
+Pennywhistle Learning - Product Manager
+Aug 2016 - Jun 2020
+- Built B2B teacher tools; ran discovery and usability studies with schools.
+
+EDUCATION
+B.A. Cognitive Science, Tufts University, 2016

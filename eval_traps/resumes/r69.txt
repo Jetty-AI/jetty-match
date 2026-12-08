@@ -1,0 +1,20 @@
+Wei Zhang
+Senior Data Scientist
+San Francisco, CA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Fennick Lending - Senior Data Scientist
+Jan 2021 - Present
+- Built fraud detection models (gradient boosting) scoring 3M applications per month.
+- Designed holdout experiments to measure model-driven policy changes.
+
+Fennick Lending - Data Scientist
+Jul 2018 - Dec 2020
+- Credit risk modeling in Python; SQL pipelines in BigQuery.
+
+EDUCATION
+M.S. Statistics, UC Berkeley, 2018
+
+SKILLS
+Python, SQL, XGBoost, causal inference, experimentation, Tableau

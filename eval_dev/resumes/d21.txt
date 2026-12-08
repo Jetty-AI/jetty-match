@@ -1,0 +1,20 @@
+Destiny Halvorsen
+Junior Frontend Developer
+Tampa, FL
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Bootcamp graduate eager to grow as a React developer.
+
+EXPERIENCE
+Frontend Developer (contract) | Freelance | May 2026 - Present
+- Built a React landing page for a local bakery
+
+Shift Manager | Sunset Grill | 2019-2025
+- Managed staff of 12
+
+EDUCATION
+Certificate, Full-Stack Web Development, Coastline Coding Bootcamp, 2026
+
+SKILLS
+React, TypeScript, Next.js, Tailwind, Jest

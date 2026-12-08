@@ -1,0 +1,24 @@
+Marisol Oyelaran
+Site Reliability Engineer III
+Portland, OR
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Reliability engineer with ten years keeping high-traffic platforms up.
+
+EXPERIENCE
+Site Reliability Engineer III | Tidepool Payments | Apr 2020 - Present
+- Run 14 production EKS clusters; led upgrade from 1.21 to 1.29 with zero customer-facing downtime
+- Wrote Terraform modules used by 30 teams; cut new-service provisioning from 3 days to 40 minutes
+- Introduced SLOs and error budgets for 22 services; incident count down 38% year over year
+- Incident commander rotation; authored 25+ blameless postmortems
+
+Systems Engineer | Quillstone Media | 2016-2020
+- Migrated on-prem VMware fleet to AWS; built Prometheus and Grafana monitoring stack
+- Wrote Python automation for patching 900 hosts
+
+EDUCATION
+B.S. Computer Engineering, Oregon State University, 2016
+
+SKILLS
+Kubernetes, Terraform, AWS, Python, Go, Prometheus, Grafana, ArgoCD

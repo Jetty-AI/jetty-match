@@ -1,0 +1,22 @@
+Oluwaseun Adeyemi
+Group Product Lead
+Charlotte, NC
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Harborline Bank (digital lending unit) - Group Product Lead
+Mar 2021 - Present
+- Lead 3 product owners for the small business lending platform.
+- Responsible for roadmapping, prioritization and quarterly planning across lending, disbursement and repayment.
+- Shipped instant loan disbursement via push-to-card; cut time-to-funds from 3 days to minutes.
+
+Harborline Bank - Senior Product Owner
+Jan 2017 - Feb 2021
+- Product owner for online account opening and money transfers; worked through KYC and AML requirements with compliance.
+- Wrote API specs with engineering for a partner integration program.
+
+Dunmore Systems - Product Owner
+2015 - 2016
+
+EDUCATION
+MBA, Wake Forest University, 2015

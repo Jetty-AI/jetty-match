@@ -1,0 +1,15 @@
+Nikhil Bose
+Columbus, OH | nikhil@example.com
+
+EXPERIENCE
+Operations Analyst, Ridgeline Grocers  (Mar 2025 to Present)
+- Store labor and shrink reporting in SQL and the BI tool
+- Built Excel model for staffing forecasts
+
+Store Associate, Ridgeline Grocers  (Sep 2022 to Feb 2025)
+- Inventory counts; promoted to analyst
+
+SKILLS
+SQL, Excel, the BI tool
+
+SYNTHETIC SAMPLE. Fictional person and companies.

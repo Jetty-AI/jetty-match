@@ -1,0 +1,15 @@
+Daniel Kwiatkowski
+Backend Engineer | Warsaw-born, based in Columbus, OH
+
+WORK
+Fernpath Health - Backend Engineer, 09/2021 to present
+  - Java services for claims intake on PostgreSQL; added read replicas and query plans review, p95 down 40%
+  - RabbitMQ consumers for eligibility checks; built dead-letter handling
+  - On-call one week per month
+Quillmate - Junior Developer, 07/2020 to 08/2021
+  - Python and Java CRUD services, wrote integration tests
+
+EDUCATION
+BSc Software Engineering, Lakeshore State University, 2020
+
+SYNTHETIC SAMPLE. Fictional person and companies.

@@ -1,0 +1,17 @@
+Jasmine Teo
+Backend Developer
+Denver, CO
+
+EXPERIENCE
+Kestrelpay, Associate Software Engineer, Jul 2025 - Present
+- Added endpoints to a Go refund service; wrote unit tests
+- Fixed a Kafka consumer offset bug during my first on-call shadow week
+Kestrelpay, Software Engineering Intern, May 2024 - Aug 2024
+- Built an internal admin tool on Postgres
+
+EDUCATION
+B.S. Computer Science, Front Range University, 2025
+
+SKILLS: Go, Java, Kafka, PostgreSQL, Docker
+
+SYNTHETIC SAMPLE. Fictional person and companies.

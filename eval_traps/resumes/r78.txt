@@ -1,0 +1,17 @@
+Grace Holloway
+Senior Data Scientist
+Boston, MA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Bayfront Health Plan - Senior Data Scientist
+2021 - Present
+- Measure impact of care management programs using claims data; difference-in-differences and propensity matching.
+- Built a 30-day readmission risk model used by 200 care managers.
+
+Bayfront Health Plan - Data Scientist
+2018 - 2021
+- Utilization forecasting in Python and SQL.
+
+EDUCATION
+M.S. Biostatistics, Boston University, 2018

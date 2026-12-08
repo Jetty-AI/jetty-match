@@ -1,0 +1,16 @@
+Ravi Chandrasekar
+Machine Learning Engineer
+Palo Alto, CA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Brookhaven AI - Machine Learning Engineer
+Jun 2024 - Present
+- Fine-tune PyTorch models for content tagging; built an evaluation harness.
+
+Stanford University - Graduate Research Assistant
+Sep 2022 - Jun 2024
+- Research on contrastive learning for recommendation.
+
+EDUCATION
+M.S. Computer Science, Stanford University, 2024

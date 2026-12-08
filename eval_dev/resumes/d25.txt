@@ -1,0 +1,17 @@
+Darnell Ashby
+IT Technician
+Newark, NJ
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+SUMMARY
+Self-taught developer moving from IT into software.
+
+EXPERIENCE
+IT Technician | Garden State Schools | 2023-Present
+- Wrote Python scripts automating account provisioning for 3,000 students
+
+EDUCATION
+A.S. Information Technology, Essex County College, 2023
+
+SKILLS
+Python, JavaScript, SQL, Git

@@ -1,0 +1,15 @@
+Vanessa Ortiz
+Staff Software Engineer
+Atlanta, GA
+SYNTHETIC SAMPLE. Fictional person and companies.
+
+EXPERIENCE
+Peachline Systems - Staff Software Engineer
+2019 - Present
+- Technical lead for the platform group; set CI/CD architecture; mentor 5 engineers (no direct reports).
+
+Peachline Systems - Senior Software Engineer
+2013 - 2019
+
+EDUCATION
+B.S. Computer Science, Georgia State University, 2013

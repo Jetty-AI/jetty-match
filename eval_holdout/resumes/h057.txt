@@ -1,0 +1,15 @@
+Mira Halloran
+Austin, TX | mira@example.com
+
+Professional Experience
+Product Manager at Stackfield Ops, 2022 - Current
+  PM for work order and quoting flows in B2B field-service SaaS
+  Shipped quote-to-invoice conversion; measured 22% faster cash collection
+
+Software Engineer at Stackfield Ops, 2017 - 2022
+  Backend features for billing service
+
+Tools
+SQL, discovery, roadmapping, API design
+
+SYNTHETIC SAMPLE. Fictional person and companies.
