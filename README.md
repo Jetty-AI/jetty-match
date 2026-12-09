@@ -185,6 +185,16 @@ jetty_match/sample_data/  resumes/ (20 synthetic)  jobs/ (3 synthetic)  labels.j
 tests/        scripts/make_sample_data.py
 ```
 
+## Learn more
+
+On openjetty.ai, by Ajay Jetty:
+
+- [How JJ Match works: architecture, scoring, guardrails and every result](https://www.openjetty.ai/products/jj-match)
+
+Blog posts:
+
+- [JJ Match: reads jobs and resumes, and never guesses a level](https://www.openjetty.ai/blog/jj-match-reads-jobs-and-never-guesses-level)
+
 ## Contact
 
 Questions and security reports: hello@openjetty.ai. See [SECURITY.md](SECURITY.md).
