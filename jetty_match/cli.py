@@ -5,6 +5,7 @@ from typing import Any
 
 import argparse
 import json
+import sys
 import threading
 import time
 
@@ -29,7 +30,7 @@ def _open_when_ready(server: Any, port: int) -> None:
     webbrowser.open(f"http://127.0.0.1:{port}")
 
 
-def main(argv: Any=None) -> None:
+def _main(argv: Any=None) -> None:
     ap = argparse.ArgumentParser(prog="jetty-match", description="Rank and search resumes against jobs.")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
@@ -334,5 +335,11 @@ def main(argv: Any=None) -> None:
         print(f"{i:>2}. {m.name:<22} {m.score:>5}{flag}\n    {m.why}")
 
 
+def main(argv: Any=None) -> None:
+    try:
+        _main(argv)
+    except FileNotFoundError as exc:
+        print(f"Error: File or directory not found: {exc.filename}", file=sys.stderr)
+        raise SystemExit(1) from None
 if __name__ == "__main__":
     main()
