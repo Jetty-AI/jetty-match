@@ -205,3 +205,28 @@ def test_serve_opens_the_page_once_ready(tmp_path):
     finally:
         server.terminate()
         server.wait(10)
+
+
+def test_cli_missing_job_file_exits_cleanly(capsys):
+    with pytest.raises(SystemExit) as exc:
+        cli.main(["rank", "missing-job.txt"])
+
+    assert exc.value.code == 1
+    err = capsys.readouterr().err
+    assert "missing-job.txt" in err
+    assert "Traceback" not in err
+
+
+def test_cli_missing_resumes_folder_exits_cleanly(capsys):
+    with pytest.raises(SystemExit) as exc:
+        cli.main([
+            "rank",
+            "jetty_match/sample_data/jobs/j1_senior_backend_fintech.txt",
+            "--resumes",
+            "missing-resumes-folder",
+        ])
+
+    assert exc.value.code == 1
+    err = capsys.readouterr().err
+    assert "missing-resumes-folder" in err
+    assert "Traceback" not in err
