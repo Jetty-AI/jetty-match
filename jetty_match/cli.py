@@ -313,10 +313,20 @@ def main(argv: Any=None) -> None:
         for i, (job, m) in enumerate(best[:a.top], 1):
             print(f"{i:>2}. {job.title:<32} {m.score:>5}\n    {m.why}")
         return
+    # Check the inputs before reading resumes: with a model key set, reading them is billed.
+    job_text = read_file(a.job) if a.cmd == "rank" else ""
+    if a.cmd == "rank" and not job_text.strip():
+        ap.exit(2, f"jetty-match: the job file is empty: {a.job}\n")
+    if a.cmd == "search" and not a.query.strip():
+        ap.exit(2, "jetty-match: the search is empty\n")
     _pool(engine, a)
+    if not engine.candidates:
+        where = " or ".join(x for x in (a.resumes, a.import_file) if x)
+        ap.exit(2, f"jetty-match: no resumes found in {where}\n" if where
+                else "jetty-match: no resumes given; use --resumes or --import\n")
     if a.cmd == "rank":
         must = [x.strip().lower() for x in a.must_have.split(",")] if a.must_have else None
-        job = engine.make_job(read_file(a.job), must_have=must, min_years=a.min_years)
+        job = engine.make_job(job_text, must_have=must, min_years=a.min_years)
         results = engine.rank(job, top_k=a.top, include_filtered=a.all)
     else:
         results = engine.search(a.query, top_k=a.top)
