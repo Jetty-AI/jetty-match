@@ -132,6 +132,44 @@ def test_cli_ats_errors_are_plain(monkeypatch, capsys):
     assert e.value.code == 2 and "JETTY_MATCH_LEVER_KEY" in capsys.readouterr().err
 
 
+def _plain_error(capsys, argv, words):
+    """The command exits 2 with one line on stderr naming the problem, and ranks nothing."""
+    with pytest.raises(SystemExit) as e:
+        cli.main(argv)
+    out, err = capsys.readouterr()
+    assert e.value.code == 2 and out == "" and len(err.strip().splitlines()) == 1 and words in err, (out, err)
+
+
+@pytest.mark.parametrize("text", ["", " \n\t\n"])
+def test_cli_rank_empty_job_file(tmp_path, capsys, text):
+    (tmp_path / "job.txt").write_text(text)
+    _plain_error(capsys, ["rank", str(tmp_path / "job.txt"), "--resumes", "jetty_match/sample_data/resumes"],
+                 "the job file is empty")
+
+
+def test_cli_rank_empty_job_file_with_must_have(tmp_path, capsys):
+    (tmp_path / "job.txt").write_text("")
+    _plain_error(capsys, ["rank", str(tmp_path / "job.txt"), "--must-have", "python",
+                          "--resumes", "jetty_match/sample_data/resumes"], "the job file is empty")
+
+
+def test_cli_rank_no_resumes_in_folder(tmp_path, capsys):
+    (tmp_path / "r").mkdir()
+    _plain_error(capsys, ["rank", "jetty_match/sample_data/jobs/j1_senior_backend_fintech.txt", "--resumes", str(tmp_path / "r")],
+                 f"no resumes found in {tmp_path / 'r'}")
+
+
+def test_cli_rank_no_resumes_in_import(tmp_path, capsys):
+    (tmp_path / "none.json").write_text("[]")
+    _plain_error(capsys, ["rank", "jetty_match/sample_data/jobs/j1_senior_backend_fintech.txt", "--import", str(tmp_path / "none.json")],
+                 f"no resumes found in {tmp_path / 'none.json'}")
+
+
+@pytest.mark.parametrize("query", ["", "   "])
+def test_cli_search_empty(capsys, query):
+    _plain_error(capsys, ["search", query, "--resumes", "jetty_match/sample_data/resumes"], "the search is empty")
+
+
 def test_cli_rank_is_logged(tmp_path, monkeypatch, capsys):
     from jetty_match.store import Store
     db = str(tmp_path / "log.db")
